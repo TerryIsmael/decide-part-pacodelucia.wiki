@@ -1,18 +1,16 @@
-Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla se puede modificar o adaptar según las necesidades pero el diario del equipo debe seguir las recomendaciones que se exponen en este documento y en el enunciado del "Proyecto de curso" que se encuentra disponible en la [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/).
 
-Es importante que no haga un diario con todas las decisiones que tome, solo incluya las que sean de interés para el desarrollo del proyecto en equipo
+#decide-part-pacodelucia-1
 
-# Nombre del proyecto, por ejemplo: decide-full-guadalquivir-1
-(usar el nombra del proyecto siguiendo el patrón indicado)
-* grupo X (1, 2 o 3 según corresponda)
-* Curso escolar: 2021/2022
+* grupo 1
+* Curso escolar: 2023/2024
 * Asignatura: Evolución y gestión de la configuración
-## Miembros del grupo (en orden alfabético según apellido): 
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+## Miembros del grupo: 
+* Arriaza Arriaza, Daniel(https://github.com/darkgigi)
+*Barrera García, Ismael(https://github.com/TerryIsmael) 
+*González Castillero, Rafael(https://github.com/rafgoncas1) 
+*Márquez Soldán, María(https://github.com/marmarsol4)
+* Morato Navarro, Juan Carlos(https://github.com/juamornav3)
+* Morato Navarro, Olegario (https://github.com/olemornav)
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: TR
