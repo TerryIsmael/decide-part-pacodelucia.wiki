@@ -5,12 +5,12 @@
 * Curso escolar: 2023/2024
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo: 
-* Arriaza Arriaza, Daniel(https://github.com/darkgigi)
-*Barrera García, Ismael(https://github.com/TerryIsmael) 
-*González Castillero, Rafael(https://github.com/rafgoncas1) 
-*Márquez Soldán, María(https://github.com/marmarsol4)
-* Morato Navarro, Juan Carlos(https://github.com/juamornav3)
-* Morato Navarro, Olegario (https://github.com/olemornav)
+*[Arriaza Arriaza, Daniel](https://github.com/darkgigi)
+*[Barrera García, Ismael](https://github.com/TerryIsmael) 
+*[González Castillero, Rafael](https://github.com/rafgoncas1) 
+*[Márquez Soldán, María](https://github.com/marmarsol4)
+*[Morato Navarro, Juan Carlos](https://github.com/juamornav3)
+*[Morato Navarro, Olegario ](https://github.com/olemornav)
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: TR
