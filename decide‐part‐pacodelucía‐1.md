@@ -1,9 +1,9 @@
-# Nombre del proyecto, por ejemplo: decide-full-guadalquivir-1
-(usar el nombra del proyecto siguiendo el patrón indicado)
-* grupo X (1, 2 o 3 según corresponda)
-* Curso escolar: 2021/2022
+decide-part-pacodelucia-1
+
+* grupo 1 
+* Curso escolar: 2023/2024
 * Asignatura: Evolución y gestión de la configuración
-## Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
+## Miembros del equipo 
 
 | Miembro | Implicación |
 | ------------- | ------------- |
@@ -15,8 +15,6 @@
 | [Morato Navarro, Olegario](https://github.com/olemornav) | [10] |
 
 ## Enlaces de interés:
-* [repositorio de código](https://github.com/loquesea) 
+* [repositorio de código](https://github.com/TerryIsmael/decide-part-pacodelucia) 
 * [sistema desplegado](https://loquesea.com.es) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
+
