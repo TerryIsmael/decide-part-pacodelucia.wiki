@@ -1,4 +1,4 @@
-# Apartados del documento de decide-part-pacodelucía-1
+# Apartados del documento
 
 ### Indicadores del proyecto
 
@@ -22,8 +22,8 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ### Integración con otros equipos
 
-* [decide-part-pacodelucía-2](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [decide-part-pacodelucía-3](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+* [decide-part-pacodelucia-2](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+* [decide-part-pacodelucia-3](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
