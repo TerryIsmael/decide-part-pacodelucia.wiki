@@ -8,8 +8,8 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Barrera García, Ismael](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 [González Castillero, Rafael](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve
 [Márquez Soldán, María](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Morato Navarro, Juan Carlos](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Implementación para modelo de votaciones por preferencia 
-[Morato Navarro, Olegario](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Implementación de modelo para votaciones Sí/No  
+[Morato Navarro, Juan Carlos](https://github.com/nombredeusuariodegithub) | 82 | 26 | 1257 | 06 | 02 | Implementación para modelo de votaciones por preferencia 
+[Morato Navarro, Olegario](https://github.com/nombredeusuariodegithub) | 80 | 24 | 1149 | 06 | 01 | Implementación de modelo para votaciones Sí/No  
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
