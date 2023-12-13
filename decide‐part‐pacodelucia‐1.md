@@ -7,12 +7,12 @@ decide-part-pacodelucia-1
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Arriaza Arriaza, Daniel](https://github.com/darkgigi) | [10] |
-| [Barrera García, Ismael](https://github.com/TerryIsmael) | [10] |
-| [González Castillero, Rafael](https://github.com/rafgoncas1) | [10] |
-| [Márquez Soldán, María](https://github.com/marmarsol4) | [10] |
-| [Morato Navarro, Juan Carlos](https://github.com/juamornav3) | [10] |
-| [Morato Navarro, Olegario](https://github.com/olemornav) | [10] |
+| [Arriaza Arriaza, Daniel](https://github.com/darkgigi) | 10 |
+| [Barrera García, Ismael](https://github.com/TerryIsmael) | 10 |
+| [González Castillero, Rafael](https://github.com/rafgoncas1) | 10 |
+| [Márquez Soldán, María](https://github.com/marmarsol4) | 10 |
+| [Morato Navarro, Juan Carlos](https://github.com/juamornav3) | 10 |
+| [Morato Navarro, Olegario](https://github.com/olemornav) | 10 |
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/TerryIsmael/decide-part-pacodelucia) 
