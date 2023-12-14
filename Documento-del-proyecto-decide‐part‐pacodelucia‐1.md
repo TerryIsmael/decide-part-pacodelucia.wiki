@@ -47,7 +47,21 @@ Adicionalmente, el proyecto permitió al equipo adquirir un conocimiento profund
 En los siguientes apartados de este documento, se explorarán en detalle los diferentes elementos que componen el sistema Decide, incluyendo configuraciones utilizadas, procesos de desarrollo específicos, lecciones aprendidas durante el proyecto, y conclusiones extraídas. Este proyecto ha sido una experiencia educativa valiosa que ha permitido al equipo aplicar y ampliar sus conocimientos en el desarrollo de software, integración continua y mejora de sistemas existentes.
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+En el siguiente apartado, abordaremos de manera detallada una posible descripción del sistema en el que se ha estado tabajando como decide-part-pacodelucia-3. Para ello, se explicará el sistema desde un punto funcional y arquitectónico, seguido de una descripción técnica de sus componentes, terminando con la relación de los mismos con el resto de subsistemas.
+
+El sistema es una versión eductiva cuya funcionalidad está basada en el voto electrónico, al cual se le han aplicado cambios para practicar lo visto en clases de la asignatura "Evaluación y gestión de la configuración"(EGC). Cabe destacar de que se trata de un software libre y público con código disponible en github y está basado en [agora-voting](https://github.com/agoravoting).
+
+En su arquitectura, podemos destacar que decide cuenta con módulos independientes conectados mediante API, lo cual nos permite no depender de un solo lenguaje com Python, además de darnos la posibilidad de distribuir la carga en diferentes máquinas y paralelizar tareas entre los miembros del equipo. Dichos módulos son los siguientes:
+* base: se trata del módulo principal por defecto del framework de Django.
+* auth: en él, se guardan los autores de los votos.
+* census: contiene el censo para añadir a usuarios con votaciones concretas para que puedan acceder y votar.
+* voting: En este módulo se crean los votos, por defecto los votos eran de una única respuesta a elegir entre varias opciones, pero se han añadido dos nuevos tipos de votación, uno para colocar un orden de preferencia entre las opciones, y otro con opciones del tipo Si o No.
+* booth: Se encarga de la parte en la que se realiza el voto por parte de los usuarios. Se requiere estar logueado y pertenecer al censo de una votación concreta.
+* mixnet: Se encarga de la parte criptográfica del sistema. 
+* postproc: se encarga del recuento de los votos para obtener un resultado.
+* Visualizer: es un frontend simple, para mostrar en una tabla los resultados, tales como el número de participantes o el propio resultado de la votación.
+
+Con esto cubrimos los módulos que contiene este sistema y como se puede comprobar, es una arquitectura simple pero que ofrece mucho juego para aprender añadiendo funcionalidades y gestionar el código con el equipo.
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
