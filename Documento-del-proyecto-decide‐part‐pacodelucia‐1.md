@@ -22,12 +22,27 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ### Integración con otros equipos
 
-* [decide-part-pacodelucia-2](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [decide-part-pacodelucia-3](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+* [decide-part-pacodelucia-2](https://github.com/nombredeusuariodegithub): el equipo ha realizado diferentes métodos de inicio de sesión para incluir en la solución final del proyecto. 
+* [decide-part-pacodelucia-3](https://github.com/nombredeusuariodegithub): la integración realizada se basa en la dependencia entre la funcionalidad de censo y nuestras interfaces y votaciones nuevas. 
 
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
+
+## Palabras clave:
+
+# Integración continua, sistema de votos, desarrollo, frontend, workflow, arquitectura
+
+En este primer apartado se proporciona un resumen del trabajo realizado por el equipo decide-part-pacodelucia-1 durante el desarrollo de la asignatura de EGC. En dicho proyecto se intenta simular y conocer el proceso de integración continua realizando cambios en el proyecto Decide, un pequeño sistema de votaciones desarrollado en el framework de Django. Para simular esta integración continua se han integrado cambios dependientes de otros dos grupos, decide-part-pacodelucia-2 y decide-part-pacodelucia-3, compartiendo un mismo repositorio y vigilando los cambios que se han ido realizando.  
+
+Durante el desarrollo del proyecto, se ha puesto un especial énfasis en mejorar el sistema Decide mediante la implementación de nuevas características y funcionalidades, en colaboración con dos equipos adicionales. Uno de nuestros aportes destacados  introduce un nuevo frontend utilizando la tecnología Vue. Este frontend se diseñó principalmente para gestionar el panel de administrador, que anteriormente se basaba en el propio panel de Django.
+
+Adicionalmente, se han incorporado dos tipos de votaciones. El primero consiste en votaciones de respuesta Sí/No, proporcionando una opción clara y directa para los votantes. El segundo tipo implica votaciones por preferencia, permitiendo a los votantes ordenar las opciones según sus preferencias. Este enfoque permite luego calcular un ranking de las opciones ofrecidas.
+
+El uso de Vue ha permitido añadir reactividad a la interfaz y permite mayor accesibilidad para el administrador a la hora de gestionar los diferentes componentes presentes en Decide. Para las votaciones se ha optado por crear nuevos modelos desde 0 debido a las pequeñas diferencias que contenían con respecto a las votaciones normales, teniendo que realizar cambios en el proceso de votación, posprocesado, creación, tipos de preguntas, etc.
+
+Estas mejoras y añadidos no solo amplían la funcionalidad del sistema Decide, sino que también enriquecen la experiencia del usuario al proporcionar opciones más flexibles y accesibles.
+
+Gracias a este proyecto el equipo ha podido conocer los diferentes procesos que involucran a la integración continua vistos durante el desarrollo de la asignatura de EGC, además de haber conseguido ofrecer propuestas que se salen un poco de lo presentado en clases al separar el frontend del backend llevando en realidad la integración de dos proyectos.
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
