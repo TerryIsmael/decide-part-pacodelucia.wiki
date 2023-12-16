@@ -44,7 +44,7 @@ Como tarea añadida que se sale de lo propuesto por la asignatura se encuentra l
 
 A  continuación se detallan cada una de las tareas en mayor profundidad:
 
-### **Empezando por el filtrado:**
+### *Empezando por el filtrado:*
 Se ha añadido una clase llamada UserData donde se recogen atributos como: 
 Id del votante, (con el que se relacionan UserData con el usuario así como con el censo), género, estado civil, trabajo, religion, año de nacimiento, país.
 Añadir este tipo de atributos consta de considerable importancia ya que las muestras representativas aseguran la inclusión de todos los tipos de individuos en la muestra. Si la muestra carece de representatividad, esta será propensa a sesgos ya sea por raza, género, sociedad, edad o clase social.
