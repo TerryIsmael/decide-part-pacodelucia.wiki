@@ -106,8 +106,7 @@
     *  Subtareas:
        *  Crear el enrutamiento y las funciones asociadas - Dani
        *  Crear la página web, implementar reactividad - Rafa
-    * Implementar una interfaz mejorada con tecnología javascript moderna,
-    * React, angular, etc. (M) para administración  - María / Ismael
+    * Implementar una interfaz mejorada con tecnología javascript moderna, React, angular, etc. (M) para administración  - María / Ismael
     * Subtareas:
       * Crear el enrutamiento y las funciones asociadas
       * Crear la página web, implementar reactividad
