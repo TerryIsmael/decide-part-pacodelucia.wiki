@@ -52,11 +52,11 @@ Así mismo da la opción de hacer un estudio donde se puedan sacar conclusiones 
 
 Una vez se implemente la funcionalidad necesaria para poder crear, actualizar y filtrar por las características, todas ellas se testean antes de subirlo a la épica correspondiente, para asegurarse de que todo lo que se sube a dicha rama funciona correctamente. 
 
-### **A continuación se comentará sobre el apartado de reutilización de censo para votaciones:**
+### *A continuación se comentará sobre el apartado de reutilización de censo para votaciones:*
 
-### **Seguidamente se expondrá en detalle los apartados relacionados con la importación y exportación :**
+### *Seguidamente se expondrá en detalle los apartados relacionados con la importación y exportación :*
 
-### **Para finalizar se explicará sobre los incrementos en el apartado de Mixnet :**
+### *Para finalizar se explicará sobre los incrementos en el apartado de Mixnet :*
 
 
 En las secciones subsiguientes de este informe, se examinarán minuciosamente los distintos componentes que conforman el sistema Decide. Esto abarcará configuraciones empleadas, procedimientos de desarrollo particulares, enseñanzas adquiridas durante la ejecución del proyecto, y las deducciones resultantes. Este proyecto ha resultado ser una experiencia educativa enriquecedora que instruyó al equipo para aplicar y ampliar sus conocimientos en el ámbito del desarrollo de software, el perfeccionamiento de sistemas preexistentes y la integración contínua.
