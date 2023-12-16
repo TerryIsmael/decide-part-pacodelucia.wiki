@@ -99,8 +99,6 @@ En el siguiente apartado se ofrece un ejemplo de cambio hipotético para poder v
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
-
 En este apartado se explicará el entorno utilizado para desarrollar los cambios en decide por parte del equipo decide-part-pacodelucia-1, además de los pasos a seguir para poder levantar el sistema correctamente en su propia máquina.
 
 Respecto al entorno de desarrollo se ha usado python 3.10 y las siguientes dependencias descritas en el archivo [requirements.txt](https://github.com/TerryIsmael/decide-part-pacodelucia/blob/develop/requirements.txt):
