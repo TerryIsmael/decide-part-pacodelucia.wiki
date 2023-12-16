@@ -1,0 +1,218 @@
+# Apartados del documento
+
+### Indicadores del proyecto
+
+Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
+------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
+[Galeano de Paz, Guillermo](https://github.com/guigalde) | HH | XX | YY | ZZ | II | Descripción breve 
+[Pérez Romero, Lucía](https://github.com/Lucperrom) | HH | XX | YY | ZZ | II | Filtrado de censo
+[Roldán García, Miguel Ángel](https://github.com/Miguel-Angel-Roldan-Garcia) | HH | XX | YY | ZZ | II | Descripción breve
+[Romero González, Juan](https://github.com/juanrg8) | HH | XX | YY | ZZ | II | Descripción breve 
+[Urquijo Martínez, Álvaro](https://github.com/Alvurqmar) |  |  | |  |  |  Descripción breve
+
+**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+
+La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
+  * Horas: número de horas empleadas en el proyecto
+  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
+  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
+  * Test: solo contar los test realizados por el equipo nuevos
+  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
+  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+
+### Integración con otros equipos
+
+* [decide-part-pacodelucia-1](https://github.com/users/TerryIsmael/projects/2): interfaces, votaciones nuevas e integración del proyecto. Dentro de las interfaces que elabora se encuentra la del censo creando una dependencia con nuestro equipo. 
+* [decide-part-pacodelucia-2](https://github.com/users/TerryIsmael/projects/4): el equipo ha realizado diferentes métodos de inicio de sesión para incluir en la solución final del proyecto. 
+
+
+## Resumen ejecutivo (800 palabras aproximadamente)
+
+## Palabras clave: Censo, filtrado, mixnet, importación, exportación, tests 
+
+El proyecto realizado por el equipo decide-part-pacodelucia-3 durante el desarrollo de la asignatura de EGC se ha centrado en el subsistema de censo:
+
+* Reutilización de censo entre diferentes votaciones
+* Grupos en censo para filtrado y agrupar
+* Importación de censo desde excel (F)
+* Importación de censo de LDAP (M)
+* Exportación de censo (F)
+
+La única de las tareas propuestas para el subsistema  de  censo que no hemos realizado es la tarea del frontend, tarea asignada al grupo decide-part-pacodelucia-1.
+
+Como tarea añadida que se sale de lo propuesto por la asignatura se encuentra la de mixnet.
+
+A  continuación se detallan cada una de las tareas en mayor profundidad:
+
+### **Empezando por el filtrado:**
+Se ha añadido una clase llamada UserData donde se recogen atributos como: 
+Id del votante, (con el que se relacionan UserData con el usuario así como con el censo), género, estado civil, trabajo, religion, año de nacimiento, país.
+Añadir este tipo de atributos consta de considerable importancia ya que las muestras representativas aseguran la inclusión de todos los tipos de individuos en la muestra. Si la muestra carece de representatividad, esta será propensa a sesgos ya sea por raza, género, sociedad, edad o clase social.
+Así mismo da la opción de hacer un estudio donde se puedan sacar conclusiones a cerca de si este tipo de características afectan a lo elegido en la votación como pueden ser relaciones entre preferencias políticas y clase social, tecnología y edad, etc.
+
+Una vez se implemente la funcionalidad necesaria para poder crear, actualizar y filtrar por las características, todas ellas se testean antes de subirlo a la épica correspondiente, para asegurarse de que todo lo que se sube a dicha rama funciona correctamente. 
+
+### **A continuación se comentará sobre el apartado de reutilización de censo para votaciones:**
+
+### **Seguidamente se expondrá en detalle los apartados relacionados con la importación y exportación :**
+
+### **Para finalizar se explicará sobre los incrementos en el apartado de Mixnet :**
+
+
+En las secciones subsiguientes de este informe, se examinarán minuciosamente los distintos componentes que conforman el sistema Decide. Esto abarcará configuraciones empleadas, procedimientos de desarrollo particulares, enseñanzas adquiridas durante la ejecución del proyecto, y las deducciones resultantes. Este proyecto ha resultado ser una experiencia educativa enriquecedora que instruyó al equipo para aplicar y ampliar sus conocimientos en el ámbito del desarrollo de software, el perfeccionamiento de sistemas preexistentes y la integración contínua.
+
+
+***
+### Descripción del sistema (1.500 palabras aproximadamente)
+
+Se expondrá el sistema desarrollado desde una perspectiva funcional y arquitectónica, detallando tanto sus componentes como su relación con otros subsistemas. Se incluirá una sección que enumerará explícitamente los cambios implementados en el proyecto.
+
+En la siguiente sección, nos adentraremos en una descripción del sistema conocido como decide-part-pacodelucia-3. Se abordará su análisis, seguido de una descripción técnica de sus componentes y su dependencia con los demás subsistemas.
+
+Este sistema representa una versión educativa cuya funcionalidad se basa en el voto electrónico, al cual se le han aplicado modificaciones para poner en práctica los conceptos aprendidos en las clases de la asignatura "Evaluación y gestión de la configuración" (EGC). Es relevante destacar que se trata de un software de código libre y público, con su código fuente disponible en GitHub y fundamentado en [agora-voting](https://github.com/agoravoting).
+
+En cuanto a su arquitectura, es destacable que Decide cuenta con módulos independientes conectados mediante una API, lo que brinda la ventaja de no depender exclusivamente de un único lenguaje como Python. Además, permite distribuir la carga en distintas máquinas y paralelizar tareas entre los miembros del equipo. Estos módulos incluyen:
+
+-Base: Módulo principal por defecto del framework de Django, que contiene funcionalidades comunes a los demás módulos. <br>
+-Auth: Encargado de gestionar la autenticación de los votantes. Se incluyen la autenticación por email, certificado digital y redes sociales. <br>
+-Census: Contiene el censo para añadir a usuarios con votaciones específicas, permitiéndoles acceder y votar. Este a través de UserData opta de caracterícticas propias para el filtrado. También se han añadido nuevos censos para la nuevas votaciones que se mencionan debajo. <br>
+-Voting: Crea los votos, originalmente de una única respuesta entre varias opciones. Se han añadido dos nuevos tipos de votación: uno para establecer un orden de preferencia entre opciones y otro con opciones de tipo Sí o No. <br>
+-Booth: Responsable de la fase en la que los usuarios emiten su voto. Requiere que estén autenticados y pertenezcan al censo de una votación específica. <br>
+-Mixnet: Encargado de la parte criptográfica del sistema, generando una clave compartida entre una red de ordenadores para cifrar votos. Este sistema garantiza el anonimato del votante y previene la manipulación de datos por parte de las autoridades. <br>
+-Postproc: Se encarga del recuento de votos para obtener un resultado, aplicando reglas diferentes según el tipo de votación. Por ejemplo, para votos de Sí o No, simplemente cuenta cuántas veces se eligió cada opción, mientras que para votaciones por orden de preferencia, se requiere una función más compleja para asignar puntuaciones según el orden seleccionado por los votantes. <br>
+-Visualizer: Un frontend simple que muestra los resultados en una tabla, incluyendo el número de participantes y el resultado de la votación. <br>
+
+Con esto cubrimos los módulos que contiene este sistema y como se puede comprobar, es una arquitectura simple pero que ofrece mucho juego para aprender incrementando funcionalidades, solucionar errores, añadir seguridad y gestionar el código con el equipo.
+
+A partir de ahora, nos centraremos en las nuevas funcionalidades añadidas por parte del equipo para este proyecto. 
+
+### **Empezando por filtrado tenemos que: **
+Se ha añadido una clase llamada UserData donde se recogen atributos como: 
+-Voter_id (id del  votante). Un tipo Positive Integer Field con el que se relacionan UserData con el usuario así como con el censo. <br>
+-Gender (género). Un tipo choiceField con las siguientes opciones: "Male" (masculino), "Female" (femenino),  "Non binary" (no binario), "No response" (No responde). <br>
+-Civil State (estado civil). Un tipo Choice Field con  las siguientes opciones: "Single" (soltero/a), "Married" (casado/a), "Divorced" (divorciado/a), "Widower" (viudo/a). <br>
+-Works (trabajos). Un tipo Choice Field con las siguientes opciones: "Student" (estudiante), "Worker" (trabajador), "Unemployed" (desempleado). <br>
+-Religion (religion). Un tipo Choice Field con las siguientes opciones: "Christianity" (cristianismo),"Islamism" (islamismo), "Hinduism" (hinduismo),"Buddhism" (budismo),"Agnosticism" (agnosticismo),"Atheism" (ateísmo),"Other" (otro). <br>
+-Born Year (año de nacimiento). Un  tipo Positive Integer con una restricción añadida en el apartado del forms donde no se permite un año que sea 100 años antes que el año actual ni ningún año posterior al año actual. <br>
+-Country (país). Un tipo Char Field de máximo 50 caracteres. <br>
+
+Haciendo uso de estos nuevos atributos se han programado método que filtren por estos así como un método para poder crear objetos de tipo UserData y poder actualizarlos.
+Los métodos de filtrado devuelven una lista con los usuarios que cumplan con la característica por la que se está filtrando.
+Para finalizar se han hecho tests que prueban al 100% todo el código añadido teniendo en cuenta todos los posibles casos.
+
+Este apartado tiene dependencia con el grupo decide-part-pacodelucia-1 ya que ellos se encargan de programar el frontend necesario para poder utilizar el filtrado añadido. 
+
+### **A continuación se comentará sobre el apartado de reutilización de censo para votaciones:**
+
+### **Seguidamente se expondrá en detalle los apartados relacionados con la importación y exportación :**
+
+### **Para finalizar se explicará sobre los incrementos en el apartado de Mixnet :**
+
+
+
+
+
+***
+### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+
+En esta sección, se proporcionará una visión general del proceso seguido y las herramientas utilizadas durante el desarrollo del proyecto. El equipo siguió un proceso guiado, basándose en las pautas ofrecidas por la asignatura. Al elegir el nivel de dificultad, se procedió a buscar módulos interesantes que permitieran una carga de trabajo esperada para la asignatura. Una vez identificados los módulos y los cambios a realizar, el equipo se comunicó con los otros dos grupos para coordinar actividades y determinar cómo generar dependencias de integración entre los grupos, ya que esto es crucial para comprender y practicar el proceso de integración continua. De esta reunión se extrajeron conclusiones y se realizaron ajustes para determinar las tareas finales a implementar. Así, el equipo decidió crear nuevos censos para las votaciones creadas por el grupo decide-part-pacodelucia-1, filtrado de censo, importación y exportación de censo, y paralelilzación de alguna de las funciones de mixnet.
+
+Con las tareas definidas, era necesario informar a los demás equipos y consensuar aspectos como la gestión de código, incidencias y la política de commits, el commit sigue la siguiente estructura: tipo: asunto #id, donde los posibles tipos son: feat, fix, reserarch, refactor, docs, test, conf, other. Se presentaron varias alternativas para establecer una política de ramas, que fueron sometidas a votación. Finalmente, se decidió utilizar una política similar a GitFlow, donde cada tarea tiene una rama feat asociada a una rama épica a la que se subirá una vez que hayan pasado los tests y con la aprobación de un compañero. Esta épica tras recibir una segunda comprobación podrá subirse a la rama develop. Finalmente,  de la rama develop se sube la versión final a la rama máster.
+
+Con las políticas de gestión de códigos e incidencias establecidas, se procedió a la asignación de tareas del equipo decide-part-pacodelucia-3. Después de este reparto, se crearon rápidamente las issues en GitHub y comenzó el desarrollo. Durante la implementación, surgieron diversas incidencias y dificultades, especialmente relacionadas con la integración con otros grupos, que implicó la modificación de varios archivos del proyecto, más concretamente, aquellos dentro de la carpeta census.
+
+Para realizar los test para las diferentes implementaciones se optó por una estrategia de casos positivos y casos negativos creando así los diferentes tests unitarios. Tras estos tests se obtuvo una cobertura superior al 80% así como habíamos asegurado en el segundo milestone.
+
+Ya hemos visto todo lo relacionado con la gestión del repositorio y qué componentes fueron los candidatos a desarrollar, falta ver qué proceso de cambio ha seguido el equipo. Para explicar dicho proceso tendremos en cuenta un hipotético caso de petición de cambio ficticio. Los pasos que se deberían realizar para procesar dicha petición es el siguiente:
+
+* Aprobación de la solicitud: lo primero que se debe hacer es recibir una solicitud de cambio la cual será estudiada minuciosamente para comprobar el posible impacto que pueda implicar en la aplicación de manera que se pueda decidir sobre si aprobarla o rechazarla. El equipo tiene mucho cuidado viendo los motivos por los que se solicita el cambio para ver si realmente es necesario para continuar con el desarrollo para evitar retrasos. Una vez se ha analizado la petición se llega a un consenso con los integrantes del equipo y si el cambio tuviese una gran trascendencia también necesitaría la aprobación de aquellos grupos afectados. En caso de finalmente ser aprobada se pasa a la siguiente fase.
+
+* Creación de una issue: Se crea una issue asociada al cambio solicitado, vinculándola a la épica correspondiente si es necesario. Si pertenece a una épica, la rama que se cree para integrar el cambio provendrá de la rama épica correspondiente. Solo entonces el desarrollador asignado puede empezar a incorporar el cambio.
+
+* Aceptación del cambio: una vez desarrollado pasará una serie de test asociados al cambio realizado para asegurarnos de que la funcionalidad trabaja como se esperaba y se creará una pull request para integrar el cambio en la rama épica. En caso de que la pull request pase el análisis de codacy y no se detecten problemas por parte del revisor, la rama del cambio será mergeada a la rama épica.
+
+* Cierre de épica: cuando la épica se completa se procede a solicitar una pull request para integrar la funcionalidad en la rama develop. Dicha pull request debe ser aprobada por Codacy y por un miembro del equipo, una vez cumpla dichos requisitos se procede a aceptar la pull request permitiendo la integración de esta funcionalidad en develop. Una vez aquí se activará el workflow para comprobar que los elementos incluidos no rompen la funcionalidad anterior y se puede crear la build.
+
+* Release: cuando hay suficiente funcionalidad en develop se genera una release y se mergea la rama develop a main finalizando con el proceso de cambio en el entorno de producción.
+
+
+***
+### Entorno de desarrollo (800 palabras aproximadamente)
+
+En esta sección se detallará el entorno empleado por el equipo decide-part-pacodelucia-3 para implementar modificaciones en Decide, así como los pasos necesarios para instalar el sistema en la propia máquina.
+
+En cuanto al entorno de desarrollo, se ha empleado Python 3.10 junto con las dependencias específicas detalladas en el archivo [requirements.txt](https://github.com/TerryIsmael/decide-part-pacodelucia/blob/develop/requirements.txt):
+
+* Django==4.1
+* pycryptodome==3.15.0
+* djangorestframework==3.14.0
+* django-cors-headers==3.13.0
+* requests==2.28.1
+* django-filter==22.1
+* psycopg2==2.9.4
+* coverage==6.5.0
+* jsonnet==0.18.0
+* django-nose==1.4.6
+* django-rest-swagger==2.2.0
+* selenium==4.7.2
+* pynose==1.4.8
+* python-decouple==3.8
+
+Como entorno de desarrollo integrado (IDE), el equipo optó por utilizar Visual Studio Code debido a las ventajas que ofrece en comparación con otros IDE similares. Este IDE se destaca por su simplicidad, ya que solo es necesario instalar las extensiones necesarias para trabajar con Python y otras extensiones útiles para facilitar el trabajo colaborativo. Estas extensiones han permitido programar de manera más ágil en tareas asignadas por parejas, además de simplificar la resolución de errores al posibilitar la colaboración simultánea de múltiples personas. La versión original de Decide solo incluía un backend, mientras que la versión de decide-part-pacodelucia incorpora tanto un backend como un frontend, lo que ha afectado la configuración predeterminada para poner en marcha Decide.
+
+El proceso que se debe realizar para configurar el entorno correctamente y permitir el funcionamiento del proyecto es el siguiente:
+1. Creación y ejecución del entorno:
+      * python3.10 -m venv egcenv
+      * source egcenv/bin/activate
+2. Instalación del proyecto:
+      * Accedemos a la carpeta del proyecto e instalamos requirements.txt con el siguiente comando: pip install -r requirements.txt
+      * Creamos nuestra base de datos siguiendo los siguientes pasos:
+        * sudo su - postgres
+        * psql -c "create user decide with password 'decide'"
+        * psql -c "create database decide owner decide"
+      * Realizamos las migraciones del proyecto:
+        * ./manage.py makemigrations
+        * ./manage.py migrate
+      * Creamos un super usuario para acceder al panel de administración de admin:
+        * ./manage.py createsuperuser
+      * Creamos nuestro archivo local_settings.py a la altura del archivo [local_settings.example.py](https://github.com/TerryIsmael/decide-part-pacodelucia/blob/develop/decide/local_settings.example.py) creado como referencia para ajustarlo a nuestra propia configuración. Concretamente cambiaremos los sigiuentes campos:
+
+      BASEURL = 'http://10.5.0.1:8000'
+      APIS = {
+      'authentication': BASEURL,
+      'base': BASEURL,
+      'booth': BASEURL,
+      'census': BASEURL,
+      'mixnet': BASEURL,
+      'postproc': BASEURL,
+      'store': BASEURL,
+      'visualizer': BASEURL,
+      'voting': BASEURL,
+      }
+
+      BACKEND_TEST_PORT = 8000
+      FRONTEND_TEST_PORT = 5173
+      ...
+      DATABASES = {
+      'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'postgres',
+        'USER': 'postgres',
+        'HOST': 'db',
+        'PORT': '5432',
+      }
+      * Utilizamos el archivo [.env.example](https://github.com/TerryIsmael/decide-part-pacodelucia/blob/develop/decide/.env.example) para crear nuestro archivo .env .
+3. Ejecutar el proyecto:
+      * ./manage.py runserver
+
+Con los cambios mencionados anteriormente su máquina podrá levantar el servidor de decide sin problemas para que pueda ser utilizado.
+
+
+***
+### Propuesta de cambio
+Se propone añadir estadísticas con las que se puede analizar en profundidad las votaciones según las características añadidas al usuario. De esta forma  se podrían hacer estudios sociales mediante el uso de la plataforma de decide.
+
+
+***
+### Conclusiones y trabajo futuro
+En cuanto a las conclusiones, es relevante destacar el notable desempeño del equipo, logrando la implementación exitosa de todas las funcionalidades, incluido el despliegue, y gestionando efectivamente el repositorio. Sin embargo, como áreas de mejora, sería beneficioso hacer hincapié en la gestión de la comunicación con los otros grupos que participaron en el mismo proyecto, ya que se experimentaron dificultades durante el desarrollo debido a falta de comunicación con algunos miembros. A pesar de estos desafíos, consideramos que se ha logrado un avance significativo que se ajusta a lo propuesto al principio del proyecto.
