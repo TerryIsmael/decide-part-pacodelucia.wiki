@@ -102,5 +102,7 @@ Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las ve
 ### Ejercicio de propuesta de cambio
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
+Un ejemplo de propuesta de cambio sería por ejemplo hacer un nuevo tipo de votación que permita varias respuestas. La forma de añadir esta función sería muy similar, ya que sería necesario crear primero una clase con este tipo de votación
+
 ### Conclusiones y trabajo futuro
 Como conclusiones obtenidas, cabe destacar que se ha realizado un buen trabajo por parte del equipo, consiguiendo implementar todas las funcionalidades, además del despliegue, todo con una buena gestión del repositorio por parte de decide-part-pacodelucia-1. Como puntos a mejorar, se debería hacer un mayor énfasis en la gestión de comunicación con los demás grupos que han participado en este mismo proyecto, ya que se han encontrado problemas durante el desarrollo debidos a faltas de comunicación con algunos miembros de. A pesar de todo esto, creemos que se ha llevado a cabo un buen incremento respecto a la aplicación por defecto que se ofrecía.
