@@ -96,13 +96,96 @@ Ya hemos visto todo lo relacionado con la gestión del repositorio y qué compon
 * Release: cuando hay suficiente funcionalidad en develop se genera una release y se mergea la rama develop a main finalizando con el proceso de cambio en el entorno de producción.
 
 En el siguiente apartado se ofrece un ejemplo de cambio hipotético para poder ver más en detalle todo el proceso descrito anteriormente.
+
 ### Entorno de desarrollo (800 palabras aproximadamente)
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+
+Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
+
+En este apartado se explicará el entorno utilizado para desarrollar los cambios en decide por parte del equipo decide-part-pacodelucia-1, además de los pasos a seguir para poder levantar el sistema correctamente en su propia máquina.
+
+Respecto al entorno de desarrollo se ha usado python 3.10 y las siguientes dependencias descritas en el archivo [requirements.txt](https://github.com/TerryIsmael/decide-part-pacodelucia/blob/develop/requirements.txt):
+
+* Django==4.1
+* pycryptodome==3.15.0
+* djangorestframework==3.14.0
+* django-cors-headers==3.13.0
+* requests==2.28.1
+* django-filter==22.1
+* psycopg2==2.9.4
+* coverage==6.5.0
+* jsonnet==0.18.0
+* django-nose==1.4.6
+* django-rest-swagger==2.2.0
+* selenium==4.7.2
+* pynose==1.4.8
+* python-decouple==3.8
+
+Como IDE el equipo ha usado Visual Studio Code dadas las ventajas que ofrece con respecto a otros IDE similares, ya que simplemente se deben instalar las extensiones necesarias para trabajar con python y otras muy útiles para poder realizar trabajo colaborativo, pues han permitido programar más rápido en tareas que se asignaron por parejas además de facilitar la solución de errores al poder participar más de una persona al mismo tiempo. La versión de Decide  contenía únicamente un backend mientras que la versión de decide-part-pacodelucia posee un backend y un frontend con lo que la configuración por defecto para levantar decide se ha visto afectada.
+
+El proceso que se debe realizar para configurar el entorno correctamente y permitir el funcionamiento del proyecto es el siguiente:
+1. Creación y ejecución del entorno:
+      * python3.10 -m venv egcenv
+      * source egcenv/bin/activate
+2. Instalación del proyecto:
+      * Accedemos a la carpeta del proyecto e instalamos requirements.txt con el siguiente comando: pip install -r requirements.txt
+      * Creamos nuestra base de datos siguiendo los siguientes pasos:
+        * sudo su - postgres
+        * psql -c "create user decide with password 'decide'"
+        * psql -c "create database decide owner decide"
+      * Realizamos las migraciones del proyecto:
+        * ./manage.py makemigrations
+        * ./manage.py migrate
+      * Creamos un super usuario para acceder al panel de administración de admin:
+        * ./manage.py createsuperuser
+      * Creamos nuestro archivo local_settings.py a la altura del archivo [local_settings.example.py](https://github.com/TerryIsmael/decide-part-pacodelucia/blob/develop/decide/local_settings.example.py) creado como referencia para ajustarlo a nuestra propia configuración. Concretamente cambiaremos los sigiuentes campos:
+
+      BASEURL = 'http://10.5.0.1:8000'
+      APIS = {
+      'authentication': BASEURL,
+      'base': BASEURL,
+      'booth': BASEURL,
+      'census': BASEURL,
+      'mixnet': BASEURL,
+      'postproc': BASEURL,
+      'store': BASEURL,
+      'visualizer': BASEURL,
+      'voting': BASEURL,
+      }
+
+      BACKEND_TEST_PORT = 8000
+      FRONTEND_TEST_PORT = 5173
+      ...
+      DATABASES = {
+      'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'postgres',
+        'USER': 'postgres',
+        'HOST': 'db',
+        'PORT': '5432',
+      }
+      * Utilizamos el archivo [.env.example](https://github.com/TerryIsmael/decide-part-pacodelucia/blob/develop/decide/.env.example) para crear nuestro archivo .env .
+3. Ejecutar el proyecto:
+      * ./manage.py runserver
+
+Con los cambios mencionados anteriormente su máquina podrá levantar el servidor de decide sin problemas para que pueda ser utilizado.
 
 ### Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+Un ejemplo de propuesta de cambio sería hacer un nuevo tipo de votación que permita varias respuestas. La forma de añadir esta función sería muy similar, ya que sería necesario crear primero una clase con este tipo de votación, así como las clases de preguntas. Después, se necesitaría tocar el módulo booth para permitir guardar varias respuestas en lugar de una única selección. Una forma viable de hacerlo sería como se hace en las votaciones por preferencia, se guarda una lista de 0 y 1, donde 0 significa que no se ha seleccionado, y 1 significa que sí se ha seleccionado. El módulo store sería distinto debido a que es necesario modificar la función de guardado y para terminar, el postprocesado debería guardar en un diccionario una suma de las diferentes opciones para poder colocarlas de mayor a menor en el módulo visualizer.
 
-Un ejemplo de propuesta de cambio sería por ejemplo hacer un nuevo tipo de votación que permita varias respuestas. La forma de añadir esta función sería muy similar, ya que sería necesario crear primero una clase con este tipo de votación
+Se propone como ejercicio, realizar un nuevo tipo de votación, que permita el uso de selección múltiple. Para ello, se pueden realizar los siguientes pasos:
+
+* 1: Crear una rama en el repositorio de tipo Epic, para poder contener todas las ramas relacionadas con la nueva funcionalidad. Podemos hacerlo desde githubm, o bien escribir el comando "git checkout -b rama_nueva" para crearla.
+* 2: Se debe crear una nueva rama de tipo Feat para añadir las nuevas funcionalidades y los test. Este proceso es muy similar al paso 1. 
+* 3: Una vez tenemos la rama, abrimos nuestro entorno de desarrollo, recomendamos Visual Studio Code por comodidad. 
+* 4: Dentro del entorno, buscamos el módulo Voting, para crear las nuevas clases de nuestra votación múltiple. Estas clases serán necesarias para el nuevo tipo de pregunta y para el nuevo tipo de voto, ya que se trabajarán funciones como tally o postprocesado de formas distintas a los demás votos.
+* 5: Una vez hemos creado estos módulos, es necesario realizar migraciones en la base datos. Esto se realizará utilizando el comando "./manage.py makemigrations", y posteriormente "./manage.py migrate". 
+* 6: Si probamos a ejecutar "./manage.py runserver", podremos comprobar que las nuevas votaciones ya se pueden crear, pero aún faltan más funciones por añadir para que todo funcione correctamente.
+* 7: Vamos a añadir una nueva función en el archivo .models del módulo Serializers, y Store.
+* 8: En el módulo booth, se debe crear una nueva vista creando una nueva función en el archivo view, y en un archivo html para usar en el frontend de nuestra aplicación. Es importante guardar bien los datos de la selección múltiple desde la vista html en el formulario. Una posible forma de hacerlo, sería guardando una lista con 0 y 1, para indicar con 0 que no se ha elegido la opción, y con 1 que sí se ha elegido la opción.
+* 9: Necesitamos añadir las funciones CRUD de la votación y para terminar, añadimos la función de tally y postprocesado. La función de postprocesado deberá recorrer la lista para asociar su posición, con claves de un diccionario que se utilizará para sumar las veces que se han elegido las distintas opciones.
+* 10: Para finalizar, se debe crear una plantillas html para el módulo Visualizer, que muestre los resultados de las votaciones en una tabla simple.
+
+Una vez terminadas las funcionalidades, se deben añadir con "git add .", crear un commit con "git commit -m "mensaje" " y enviar los cambios al repositorio con "git push".
 
 ### Conclusiones y trabajo futuro
 Como conclusiones obtenidas, cabe destacar que se ha realizado un buen trabajo por parte del equipo, consiguiendo implementar todas las funcionalidades, además del despliegue, todo con una buena gestión del repositorio por parte de decide-part-pacodelucia-1. Como puntos a mejorar, se debería hacer un mayor énfasis en la gestión de comunicación con los demás grupos que han participado en este mismo proyecto, ya que se han encontrado problemas durante el desarrollo debidos a faltas de comunicación con algunos miembros de. A pesar de todo esto, creemos que se ha llevado a cabo un buen incremento respecto a la aplicación por defecto que se ofrecía.
