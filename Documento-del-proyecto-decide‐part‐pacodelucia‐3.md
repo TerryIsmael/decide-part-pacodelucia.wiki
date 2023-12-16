@@ -86,7 +86,7 @@ Con esto cubrimos los módulos que contiene este sistema y como se puede comprob
 
 A partir de ahora, nos centraremos en las nuevas funcionalidades añadidas por parte del equipo para este proyecto. 
 
-### **Empezando por filtrado tenemos que: **
+### *Empezando por filtrado tenemos que: *
 Se ha añadido una clase llamada UserData donde se recogen atributos como: 
 -Voter_id (id del  votante). Un tipo Positive Integer Field con el que se relacionan UserData con el usuario así como con el censo. <br>
 -Gender (género). Un tipo choiceField con las siguientes opciones: "Male" (masculino), "Female" (femenino),  "Non binary" (no binario), "No response" (No responde). <br>
@@ -102,11 +102,11 @@ Para finalizar se han hecho tests que prueban al 100% todo el código añadido t
 
 Este apartado tiene dependencia con el grupo decide-part-pacodelucia-1 ya que ellos se encargan de programar el frontend necesario para poder utilizar el filtrado añadido. 
 
-### **A continuación se comentará sobre el apartado de reutilización de censo para votaciones:**
+### *A continuación se comentará sobre el apartado de reutilización de censo para votaciones:*
 
-### **Seguidamente se expondrá en detalle los apartados relacionados con la importación y exportación :**
+### *Seguidamente se expondrá en detalle los apartados relacionados con la importación y exportación :*
 
-### **Para finalizar se explicará sobre los incrementos en el apartado de Mixnet :**
+### *Para finalizar se explicará sobre los incrementos en el apartado de Mixnet :*
 
 
 
