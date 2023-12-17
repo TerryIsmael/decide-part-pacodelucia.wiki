@@ -6,7 +6,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Galeano de Paz, Guillermo](https://github.com/guigalde) | HH | XX | YY | ZZ | II | Descripción breve 
 [Pérez Romero, Lucía](https://github.com/Lucperrom) | HH | XX | YY | ZZ | II | Filtrado de censo
-[Roldán García, Miguel Ángel](https://github.com/Miguel-Angel-Roldan-Garcia) | HH | XX | YY | ZZ | II | Descripción breve
+[Roldán García, Miguel Ángel](https://github.com/Miguel-Angel-Roldan-Garcia) | HH | XX | YY | ZZ | II | DImportación/Exportación de censo. Render
 [Romero González, Juan](https://github.com/juanrg8) | HH | XX | YY | ZZ | II | Descripción breve 
 [Urquijo Martínez, Álvaro](https://github.com/Alvurqmar) |  |  | |  |  |  Descripción breve
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
