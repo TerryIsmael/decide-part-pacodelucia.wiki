@@ -82,7 +82,7 @@ A partir de ahora, nos centraremos en las nuevas funcionalidades añadidas por p
   1) Mata al proceso encargado de correr la aplicación de frontend de decide.
   2) Se realiza una llamada al teardown de NoseTestSuiteRunner
 
-Para hacer esto configurable se han añadido dos variables en la configuración de decide, BACKEND_TEST_PORT el puerto en el que se iniciará el backend a la hora de hacer los test de selenium y FRONTEND_TEST_PORT el puerto en el que se iniciará el frontend.
+  Para hacer esto configurable se han añadido dos variables en la configuración de decide, BACKEND_TEST_PORT el puerto en el que se iniciará el backend a la hora de hacer los test de selenium y FRONTEND_TEST_PORT el puerto en el que se iniciará el frontend.
 * Workflow: Para que ahora el workflow fuese capaz de lanzar los test de selenium, tras haberse implementado el CustomNoseTestSuiteRunner, era necesario modificarlo para que instalara las dependencias necesarias al iniciar el proyecto de frontend. Para ello se realiza un setup en el workflow con la versión de 21 de node y posteriormente se instalan las dependencias. Además se reconfigura el archivo local_settings.gactions.py para que aporte la configuración nueva que necesita el CustomNoseTestSuiteRunner.
 * Despliegue con Docker: Se ha creado un Dockerfile-front que se encarga de inicializar el contenedor para el proyecto frontend, y se ha reconfigurado el archivo docker-compose.yml para involucrar este nuevo contenedor en el entorno de manera adecuada.
 
