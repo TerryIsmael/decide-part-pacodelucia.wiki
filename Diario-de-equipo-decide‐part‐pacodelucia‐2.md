@@ -9,7 +9,7 @@
 * [Ruiz Aguilar, Pedro Jesús](https://github.com/PedroRuizAguilar) / (cocode2002@gmail.com)
 * [Ruiz Jurado, Ismael](https://github.com/IsmaelRuizJurado) / (ismruijur@alum.us.es)
 * [Sánchez San José, Iván](https://github.com/Yuuta094) / (YvanSan094@gmail.com)
-* [Sosa Corral, Alejando](https://github.com/AleSosa13) 
+* [Sosa Corral, Alejando](https://github.com/AleSosa13) / (alesoscor@alum.us.es)
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: 7
 * Total de reuniones presenciales: 2
