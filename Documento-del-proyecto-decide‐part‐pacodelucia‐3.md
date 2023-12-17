@@ -9,7 +9,6 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Roldán García, Miguel Ángel](https://github.com/Miguel-Angel-Roldan-Garcia) | HH | XX | YY | ZZ | II | Descripción breve
 [Romero González, Juan](https://github.com/juanrg8) | HH | XX | YY | ZZ | II | Descripción breve 
 [Urquijo Martínez, Álvaro](https://github.com/Alvurqmar) |  |  | |  |  |  Descripción breve
-
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
