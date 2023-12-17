@@ -73,14 +73,14 @@ A partir de ahora, nos centraremos en las nuevas funcionalidades añadidas por p
 * Interfaz mejorada de Vue para administración: Dado que el sistema contaba con la consola de administración de Django, el equipo se ha encargado de implementar un proyecto de Vue3, haciendo uso de la estructura de Composition API. Se ha implementado un total de 10 pantallas: home para admin, login para admin, votaciones, preguntas, autoridades, censos, usuarios, votos, tokens y mixnet. Para dicha tarea se han creado nuevos métodos de backend.
 * Interfaz mejorada con Vue para el usuario: Dado que la experiencia de usuario era bastante pobre, se realizó un diseño de una pantalla principal "Home" la cual es el punto inicial de nuestro frontend. En esta pantalla los usuarios loggeados podrán acceder fácilmente a todas las votaciones las cuales ellos formen parte del censo, dividiéndolas según su estado (Abiertas, Próximas y cerradas) pudiendo votar (o no) o visualizar el resultado de la votacion según el estado. En caso de que el usuario no esté registrado se muestra claramente que debe registrarse para ver las votaciones. Se ha creado un componente navbar desde el que el usuario podrá loggearse y desloggearse en cualquier punto de la aplicación donde este componente esté visible. La pantalla de login es simple y mostrará mensaje de error o éxito cuando corresponda. En cuanto a la cabina de votación, se ha mejorado la seguridad, comprobando el estado de la votación y mostrando mensaje de error en caso de que no sea una votación abierta. Tras enviar un voto, el usuario podrá comprobar la opción votada y volver a la página principal. Este voto se manda de forma encriptada usando el criptosistema asimétrico ElGamal. Finalmente, en caso de hacer peticiones a urls que no existen se muestra una pantalla de error 404. Para la implementación de estas funcionalidades ha sido necesario crear 2 endopoint en el backend, uno se encarga de devolver las votaciones de las cuales un usuario loggeado forma parte del censo y otra devuelve una votación según la id, pasando las claves públicas de ElGamal a cadena de texto para evitar problemas con los scripts de criptografía necesarios en javascript, además de aportar el número "KEYBITS" de la configuración.
 * custom_runner.py: A la hora de realizar test de frontend (con selenium) nos percatamos de una carencia. ¿De qué forma lanzamos el frontend automáticamente al realizar los tests? Pues no fue una solución sencilla ya que no existía demasiada información en internet sobre esta cuestión. Finalmente, Rafael González Castillero plantea crear una clase CustomNoseTestSuiteRunner que extiende a NoseTestSuiteRunner, y realiza las siguientes tareas:
-> #### Setup
-> 1) Mata al proceso encargado de correr la aplicación de frontend de decide.
-> 2) Añade la variable de entorno necesaria en el frontend.
-> 3) Lanza el frontend en segundo plano y escribe la salida en un archivo "nohup.out" para debbuggear en caso de errores locales.
-> 4) Se realiza una llamada al setup de NoseTestSuiteRunner
-> #### Teardown
-> 1) Mata al proceso encargado de correr la aplicación de frontend de decide.
-> 2) Se realiza una llamada al teardown de NoseTestSuiteRunner
+  #### Setup
+  1) Mata al proceso encargado de correr la aplicación de frontend de decide.
+  2) Añade la variable de entorno necesaria en el frontend.
+  3) Lanza el frontend en segundo plano y escribe la salida en un archivo "nohup.out" para debbuggear en caso de errores locales.
+  4) Se realiza una llamada al setup de NoseTestSuiteRunner
+  #### Teardown
+  1) Mata al proceso encargado de correr la aplicación de frontend de decide.
+  2) Se realiza una llamada al teardown de NoseTestSuiteRunner
 
 Para hacer esto configurable se han añadido dos variables en la configuración de decide, BACKEND_TEST_PORT el puerto en el que se iniciará el backend a la hora de hacer los test de selenium y FRONTEND_TEST_PORT el puerto en el que se iniciará el frontend.
 * Workflow: Para que ahora el workflow fuese capaz de lanzar los test de selenium, tras haberse implementado el CustomNoseTestSuiteRunner, era necesario modificarlo para que instalara las dependencias necesarias al iniciar el proyecto de frontend. Para ello se realiza un setup en el workflow con la versión de 21 de node y posteriormente se instalan las dependencias. Además se reconfigura el archivo local_settings.gactions.py para que aporte la configuración nueva que necesita el CustomNoseTestSuiteRunner.
