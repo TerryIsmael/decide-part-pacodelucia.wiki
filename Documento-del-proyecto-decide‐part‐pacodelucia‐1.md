@@ -6,7 +6,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Arriaza Arriaza, Daniel](https://github.com/darkgigi) | HH | XX | YY | ZZ | II | Descripción breve 
 [Barrera García, Ismael](https://github.com/TerryIsmael) | HH | XX | YY | ZZ | II | Descripción breve 
-[González Castillero, Rafael](https://github.com/rafgoncas1) | 95 | XX | YY | 8 | 7 | Login, Home, 404, Navbar, Proceso votación y encriptado, custom_runner.py, workflow, docker 
+[González Castillero, Rafael](https://github.com/rafgoncas1) | 95 | XX | YY | 8 | 7 | Login, Home, 404, Navbar, Proceso votación y encriptado, custom_runner.py, Workflow, Docker 
 [Márquez Soldán, María](https://github.com/marmarsol4) | HH | XX | YY | ZZ | II | Descripción breve 
 [Morato Navarro, Juan Carlos](https://github.com/juamornav3) | 82 | 26 | 1257 | 06 | 02 | Implementación para modelo de votaciones por preferencia 
 [Morato Navarro, Olegario](https://github.com/olemornav) | 80 | 24 | 1149 | 06 | 01 | Implementación de modelo para votaciones Sí/No  
