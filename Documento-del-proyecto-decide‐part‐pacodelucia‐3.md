@@ -172,11 +172,13 @@ Juan Romero González -> Reutilización de censo para diferentes votaciones <br>
 Pruebas a realizar: Testing de filtrado de censo según características del mismo como género, edad, estado civil… Para los censos nuevos para diferentes tipos de votación utilizamos las pruebas ya existentes para census modificando algunos elementos. Y en el caso de las pruebas de Mixnet:
 comprobar los tiempos de ejecución del mismo suit de pruebas para el código de ejecución en serie y en paralelo. Se debe tener en cuenta que la paralelización puede resultar más lenta por ejecutarse en una máquina virtual con recursos muy limitados. A pesar de esto se considera que las tareas realizadas en este módulo son “CPU-bound tasks” por lo que teóricamente se benefician mucho de la paralelización y en una máquina con mayor potencia si supondría una mejora notable.
 
-Después del reparto y la estrategia de testing, se crearon rápidamente las issues en GitHub y comenzó el desarrollo. Durante la implementación, surgieron diversas incidencias y dificultades, especialmente relacionadas con la integración con otros grupos, que implicó la modificación de varios archivos del proyecto, más concretamente, aquellos dentro de la carpeta census. Esto resultó en dos lecciones aprendidas: <br>
+Después del reparto y la estrategia de testing, se crearon rápidamente las issues en GitHub y comenzó el desarrollo. Durante la implementación, surgieron diversas incidencias y dificultades, especialmente relacionadas con la integración con otros grupos, que implicó la modificación de varios archivos del proyecto, más concretamente, aquellos dentro de la carpeta census. <br>
+
+**Esto resultó en dos lecciones aprendidas:** <br>
 -La primera es una mejor comunicación entre los grupos implicados ya que al no haber organizado con antelación cómo iban a desarrollar sus tareas cada parte esto provocó que a la hora de hacer la integración fuesen incompatibles teniendo que reescribir gran parte del código. <br>
 -La segunda es empezar con la integración con mayor antelación, siendo esta en concreto escasos días antes de la entrega provocó estrés en los integrantes.
 
-Así mismo también cabe destacar algunos aspectos positivos del equipo:
+**Así mismo también cabe destacar algunos aspectos positivos del equipo:** <br>
 -Asignación de tareas de forma equitativa. <br>
 -Se ha fomentado el trabajo en equipo. <br>
 -Nos hemos adaptado correctamente a decide y el uso de django. <br>
