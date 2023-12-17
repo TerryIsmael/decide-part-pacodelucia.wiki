@@ -33,20 +33,21 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 El proyecto realizado por el equipo decide-part-pacodelucia-3 durante el desarrollo de la asignatura de EGC se ha centrado en el subsistema de censo:
 
 * Reutilización de censo entre diferentes votaciones
-* Grupos en censo para filtrado y agrupar
+* Grupos en censo para filtrado
 * Importación de censo desde excel (F)
 * Importación de censo de LDAP (M)
 * Exportación de censo (F)
 
 La única de las tareas propuestas para el subsistema  de  censo que no hemos realizado es la tarea del frontend, tarea asignada al grupo decide-part-pacodelucia-1.
 
-Como tarea añadida que se sale de lo propuesto por la asignatura se encuentra la de mixnet.
+Como tarea añadida que se sale de lo propuesto por la asignatura se encuentra:
+* La paralelización de mixnet.
 
-A  continuación se detallan cada una de las tareas en mayor profundidad:
+A  continuación se resume cada una de las tareas así como su utilidad:
 
 ### *Empezando por el filtrado:*
 Se ha añadido una clase llamada UserData donde se recogen atributos como: 
-Id del votante, (con el que se relacionan UserData con el usuario así como con el censo), género, estado civil, trabajo, religion, año de nacimiento, país.
+Id del votante, (con el que se relacionan UserData con el usuario así como con el censo), género, estado civil, trabajo, religion, año de nacimiento, país. <br>
 Añadir este tipo de atributos consta de considerable importancia ya que las muestras representativas aseguran la inclusión de todos los tipos de individuos en la muestra. Si la muestra carece de representatividad, esta será propensa a sesgos ya sea por raza, género, sociedad, edad o clase social.
 Así mismo da la opción de hacer un estudio donde se puedan sacar conclusiones a cerca de si este tipo de características afectan a lo elegido en la votación como pueden ser relaciones entre preferencias políticas y clase social, tecnología y edad, etc.
 
@@ -59,7 +60,7 @@ Una vez se implemente la funcionalidad necesaria para poder crear, actualizar y 
 ### *Para finalizar se explicará sobre los incrementos en el apartado de Mixnet :*
 
 
-En las secciones subsiguientes de este informe, se examinarán minuciosamente los distintos componentes que conforman el sistema Decide. Esto abarcará configuraciones empleadas, procedimientos de desarrollo particulares, enseñanzas adquiridas durante la ejecución del proyecto, y las deducciones resultantes. Este proyecto ha resultado ser una experiencia educativa enriquecedora que instruyó al equipo para aplicar y ampliar sus conocimientos en el ámbito del desarrollo de software, el perfeccionamiento de sistemas preexistentes y la integración contínua.
+En las secciones siguientes de este informe, se examinarán minuciosamente los distintos componentes que conforman el sistema Decide. Esto abarcará configuraciones empleadas, procedimientos de desarrollo particulares, enseñanzas adquiridas durante la ejecución del proyecto, y las deducciones resultantes. Este proyecto ha resultado ser una experiencia educativa enriquecedora que instruyó al equipo para aplicar y ampliar sus conocimientos en el ámbito del desarrollo de software, el perfeccionamiento de sistemas preexistentes y la integración continua.
 
 
 ***
@@ -84,7 +85,7 @@ En cuanto a su arquitectura, es destacable que Decide cuenta con módulos indepe
 
 Con esto cubrimos los módulos que contiene este sistema y como se puede comprobar, es una arquitectura simple pero que ofrece mucho juego para aprender incrementando funcionalidades, solucionar errores, añadir seguridad y gestionar el código con el equipo.
 
-A partir de ahora, nos centraremos en las nuevas funcionalidades añadidas por parte del equipo para este proyecto. 
+A partir de ahora, nos centraremos con más detalle en las nuevas funcionalidades añadidas por parte del equipo para este proyecto. 
 
 ### *Empezando por filtrado tenemos que: *
 Se ha añadido una clase llamada UserData donde se recogen atributos como: 
@@ -117,13 +118,15 @@ Este apartado tiene dependencia con el grupo decide-part-pacodelucia-1 ya que el
 
 En esta sección, se proporcionará una visión general del proceso seguido y las herramientas utilizadas durante el desarrollo del proyecto. El equipo siguió un proceso guiado, basándose en las pautas ofrecidas por la asignatura. Al elegir el nivel de dificultad, se procedió a buscar módulos interesantes que permitieran una carga de trabajo esperada para la asignatura. Una vez identificados los módulos y los cambios a realizar, el equipo se comunicó con los otros dos grupos para coordinar actividades y determinar cómo generar dependencias de integración entre los grupos, ya que esto es crucial para comprender y practicar el proceso de integración continua. De esta reunión se extrajeron conclusiones y se realizaron ajustes para determinar las tareas finales a implementar. Así, el equipo decidió crear nuevos censos para las votaciones creadas por el grupo decide-part-pacodelucia-1, filtrado de censo, importación y exportación de censo, y paralelilzación de alguna de las funciones de mixnet.
 
-Con las tareas definidas, era necesario informar a los demás equipos y consensuar aspectos como la gestión de código, incidencias y la política de commits, el commit sigue la siguiente estructura: tipo: asunto #id, donde los posibles tipos son: feat, fix, reserarch, refactor, docs, test, conf, other. Se presentaron varias alternativas para establecer una política de ramas, que fueron sometidas a votación. Finalmente, se decidió utilizar una política similar a GitFlow, donde cada tarea tiene una rama feat asociada a una rama épica a la que se subirá una vez que hayan pasado los tests y con la aprobación de un compañero. Esta épica tras recibir una segunda comprobación podrá subirse a la rama develop. Finalmente,  de la rama develop se sube la versión final a la rama máster.
+Con las tareas definidas, era necesario informar a los demás equipos y consensuar aspectos como la gestión de incidencias, cambios, ramas y la gestión del código así como la política de commits.
 
-Con las políticas de gestión de códigos e incidencias establecidas, se procedió a la asignación de tareas del equipo decide-part-pacodelucia-3. Después de este reparto, se crearon rápidamente las issues en GitHub y comenzó el desarrollo. Durante la implementación, surgieron diversas incidencias y dificultades, especialmente relacionadas con la integración con otros grupos, que implicó la modificación de varios archivos del proyecto, más concretamente, aquellos dentro de la carpeta census.
+**En cuanto a la gestión de incidencias:**
+Para gestionar las incidencias usamos issues dentro de github.
+Seguirán una plantilla donde se incluirá: Descripción breve, configuración utilizada, lugar del fallo (módulo), pasos para reproducirlo e información adicional, si procede.
+Se puntuará la prioridad con un número de 1 a 5.
+Se asignará un tipo a la indicencia: BUG, FEAT, INTERFACE, INTEGRATION, para bug, funcionalidad, interfaz de usuario ó integración, respectivamente.
 
-Para realizar los test para las diferentes implementaciones se optó por una estrategia de casos positivos y casos negativos creando así los diferentes tests unitarios. Tras estos tests se obtuvo una cobertura superior al 80% así como habíamos asegurado en el segundo milestone.
-
-Ya hemos visto todo lo relacionado con la gestión del repositorio y qué componentes fueron los candidatos a desarrollar, falta ver qué proceso de cambio ha seguido el equipo. Para explicar dicho proceso tendremos en cuenta un hipotético caso de petición de cambio ficticio. Los pasos que se deberían realizar para procesar dicha petición es el siguiente:
+**En cuanto a la gestión de cambios:** Se usarán issues de github, con una estructura similar a las incidencias. Se incluirá: Descripción breve, configuración a utilizar, lugar del cambio y cómo se planea hacer. Una vez tenemos la solicitud el proceso continuaría de la siguiente forma:
 
 * Aprobación de la solicitud: lo primero que se debe hacer es recibir una solicitud de cambio la cual será estudiada minuciosamente para comprobar el posible impacto que pueda implicar en la aplicación de manera que se pueda decidir sobre si aprobarla o rechazarla. El equipo tiene mucho cuidado viendo los motivos por los que se solicita el cambio para ver si realmente es necesario para continuar con el desarrollo para evitar retrasos. Una vez se ha analizado la petición se llega a un consenso con los integrantes del equipo y si el cambio tuviese una gran trascendencia también necesitaría la aprobación de aquellos grupos afectados. En caso de finalmente ser aprobada se pasa a la siguiente fase.
 
@@ -134,6 +137,45 @@ Ya hemos visto todo lo relacionado con la gestión del repositorio y qué compon
 * Cierre de épica: cuando la épica se completa se procede a solicitar una pull request para integrar la funcionalidad en la rama develop. Dicha pull request debe ser aprobada por Codacy y por un miembro del equipo, una vez cumpla dichos requisitos se procede a aceptar la pull request permitiendo la integración de esta funcionalidad en develop. Una vez aquí se activará el workflow para comprobar que los elementos incluidos no rompen la funcionalidad anterior y se puede crear la build.
 
 * Release: cuando hay suficiente funcionalidad en develop se genera una release y se mergea la rama develop a main finalizando con el proceso de cambio en el entorno de producción.
+
+**En cuanto a la gestión de ramas**
+Para realizar el branching usamos un sistema similar a git-flow con una jerarquía en la que se tiene la rama main y develop como ramas principales. Un nivel por debajo tenemos las ramas de las épicas y en el nivel más bajo, ramas por features. El proceso de subir cambios se hace así:
+feature branch->epic branch->develop->main
+Estos merges se realizan mediante pull request que deben ser aprobadas por otros compañeros diferentes a los que la crean así como pasar el test de Codacy y los tests propios que comprueben el correcto funcionamiento del código.
+
+**En cuanto a la gestión del código y la política de commits:**
+Para gestionar el código usamos: Un repositorio de github
+Para gestionar el desarrollo del código usamos: Gitflow, Issues, Ramas por épica y por tareas, Versionado, Github actions -> Tests y coverage
+
+El commit sigue la siguiente estructura: tipo: asunto #id cuerpo, donde los posibles tipos son: feat, fix, reserarch, refactor, docs, test, conf, other. 
+Las siete reglas a usar para el mensaje de commit de git:
+
+● Separa el título del cuerpo con una línea en blanco <br>
+● Limita título a 50 caracteres <br>
+● No termines el título con un punto <br>
+● Utiliza el modo imperativo en el título <br>
+● Limita el cuerpo a 72 caracteres <br>
+● Utiliza el cuerpo para explicar qué, por qué y cómo. El cuerpo es opcional. <br>
+Ejemplo -> conf : Actualizado docker-compose.yml #1
+
+
+**Con las políticas establecidas, se procedió a la asignación de tareas del equipo decide-part-pacodelucia-3:** <br>
+Guillermo Galeano de Paz -> Paralelización de Mixnet <br>
+Lucía Pérez Romero -> Filtrado de censo, integración con decide-part-pacodelucia1 <br>
+Miguel Ángel Roldán García -> Importación de censo en LDAP, excel y exportación, despliegue con docker. <br>
+Juan Romero González -> Reutilización de censo para diferentes votaciones <br>
+Álvaro Urquijo Martínez -> En un principio se iba a encargar de la reutilización de censo, una vez abandonó el proyecto esta tarea se reasignó a Juan Romero. <br>
+
+**Una vez establecido el reparto de tareas se redactó la estrategia a seguir para el testing:** <br>
+-Principalmente test unitarios. <br>
+-Se buscará conseguir un coverage de pruebas de al menos un 80%. <br>
+Pruebas a realizar: Testing de filtrado de censo según características del mismo como género, edad, estado civil… Para los censos nuevos para diferentes tipos de votación utilizamos las pruebas ya existentes para census modificando algunos elementos. Y en el caso de las pruebas de Mixnet:
+comprobar los tiempos de ejecución del mismo suit de pruebas para el código de ejecución en serie y en paralelo. Se debe tener en cuenta que la paralelización puede resultar más lenta por ejecutarse en una máquina virtual con recursos muy limitados. A pesar de esto se considera que las tareas realizadas en este módulo son “CPU-bound tasks” por lo que teóricamente se benefician mucho de la paralelización y en una máquina con mayor potencia si supondría una mejora notable.
+
+Después del reparto y la estrategia de testing, se crearon rápidamente las issues en GitHub y comenzó el desarrollo. Durante la implementación, surgieron diversas incidencias y dificultades, especialmente relacionadas con la integración con otros grupos, que implicó la modificación de varios archivos del proyecto, más concretamente, aquellos dentro de la carpeta census. Esto resultó en dos lecciones aprendidas: <br>
+-La primera es una mejor comunicación entre los grupos implicados ya que al no haber organizado con antelación cómo iban a desarrollar sus tareas cada parte esto provocó que a la hora de hacer la integración fuesen incompatibles teniendo que reescribir gran parte del código. <br>
+-La segunda es empezar con la integración con mayor antelación, siendo esta en concreto escasos días antes de la entrega provocó estrés en los integrantes.
+
 
 
 ***
