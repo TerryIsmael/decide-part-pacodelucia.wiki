@@ -176,6 +176,10 @@ Después del reparto y la estrategia de testing, se crearon rápidamente las iss
 -La primera es una mejor comunicación entre los grupos implicados ya que al no haber organizado con antelación cómo iban a desarrollar sus tareas cada parte esto provocó que a la hora de hacer la integración fuesen incompatibles teniendo que reescribir gran parte del código. <br>
 -La segunda es empezar con la integración con mayor antelación, siendo esta en concreto escasos días antes de la entrega provocó estrés en los integrantes.
 
+Así mismo también cabe destacar algunos aspectos positivos del equipo:
+-Asignación de tareas de forma equitativa. <br>
+-Se ha fomentado el trabajo en equipo. <br>
+-Nos hemos adaptado correctamente a decide y el uso de django. <br>
 
 
 ***
