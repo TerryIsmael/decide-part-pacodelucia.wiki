@@ -36,6 +36,8 @@ El proyecto realizado por el equipo decide-part-pacodelucia-3 durante el desarro
 * Importación de censo desde excel (F)
 * Importación de censo de LDAP (M)
 * Exportación de censo (F)
+* Censos para votaciones si/no
+* Censos para votaciones de preferencia
 
 La única de las tareas propuestas para el subsistema  de  censo que no hemos realizado es la tarea del frontend, tarea asignada al grupo decide-part-pacodelucia-1.
 
