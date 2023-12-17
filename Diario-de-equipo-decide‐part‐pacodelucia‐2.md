@@ -18,7 +18,7 @@
 
 
 # Actas realizadas por el equipo
-## ACTA 1
+## ACTA 2023-01
 * ### Asistentes: 
   * José Javier Alcobendas Santo, Pedro Jesús Ruiz Aguilar, Ismael Ruiz Jurado, Iván Sánchez San José, Alejandro Sosa Corral.
 
@@ -30,7 +30,7 @@
   * Reunión para conocer a los integrantes del grupo, comentar acerca de nuestras fortalezas, el desempeño a realizar en el trabajo y el compromiso de cada uno con respecto al trabajo ha realizar.
 
 
-## ACTA 2
+## ACTA 2023-02
 * ### Asistentes: 
   * José Javier Alcobendas Santo, Pedro Jesús Ruiz Aguilar, Ismael Ruiz Jurado, Iván Sánchez San José, Alejandro Sosa Corral.
 * ### Objetivo:
@@ -40,7 +40,7 @@
 * ### Resumen:
   * Reunión para argumentar por escrito el compromiso que ha de tener cada integrante del grupo adjuntando el castigo de no cumplir con lo escrito en el documento.
 
-## ACTA 3
+## ACTA 2023-03
 * ### Asistentes:
   * José Javier Alcobendas Santo, Pedro Jesús Ruiz Aguilar, Ismael Ruiz Jurado, Iván Sánchez San José, Alejandro Sosa Corral.
 * ### Objetivo:
@@ -50,7 +50,7 @@
 * ### Resumen:
   * Reunión para decidir introducir un nuevo miembro en el grupo. Dicha reunión concluyo con el nuevo miembro, Ángel Lorenzo Casas.
 
-## ACTA 4
+## ACTA 2023-04
 * ### Asistentes: 
   * José Javier Alcobendas Santo, Ángel Lorenzo Casas Pedro Jesús Ruiz Aguilar, Ismael Ruiz Jurado, Iván Sánchez San José, Alejandro Sosa Corral.
 * ### Objetivo:
@@ -60,7 +60,7 @@
 * ### Resumen:
   * Reunión en la universidad y realizada mediante una votación democrática para decidir en que se centrará el trabajo del equipo. Dando como resultado que el equipo trabajará en los módulos: Autenticación y pintado de gráficas.
 
-## ACTA 5
+## ACTA 2023-05
 * ### Asistentes: 
   * José Javier Alcobendas Santo, Ángel Lorenzo Casas Pedro Jesús Ruiz Aguilar, Ismael Ruiz Jurado, Iván Sánchez San José, Alejandro Sosa Corral.
 * ### Objetivo:
@@ -74,7 +74,7 @@
     * Pintado de gráficas y estudio de datos (F) (2 Personas)
     * Mostrar información relevante en tiempo real, como el número de votos, porcentaje del censo, estadísticas de votantes, según perfiles, etc. (F) (2 Personas)
 
-## ACTA 6
+## ACTA 2023-06
 * ### Asistentes: 
   * José Javier Alcobendas Santo, Ángel Lorenzo Casas Pedro Jesús Ruiz Aguilar, Ismael Ruiz Jurado, Iván Sánchez San José, Alejandro Sosa Corral.
 * ### Objetivo:
@@ -84,7 +84,7 @@
 * ### Resumen:
   * Reunión por la plataforma de Discord para corroborar el funcionamiento del equipo y la realización de las tareas asignadas
    
-## ACTA 7
+## ACTA 2023-07
 * ### Asistentes:
   * José Javier Alcobendas Santo, Ángel Lorenzo Casas Pedro Jesús Ruiz Aguilar, Ismael Ruiz Jurado, Iván Sánchez San José, Alejandro Sosa Corral.
 * ### Objetivo:
