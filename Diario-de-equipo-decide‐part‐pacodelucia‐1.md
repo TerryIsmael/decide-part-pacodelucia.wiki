@@ -47,28 +47,31 @@
       * Feat/2-Enrutamiento
 
   * ### Acuerdo 2023-01-02: Para la gestión de commits se seguirá el formato propuesto a continuación:
-    #### La estructura es 
-    * tipo: asunto #id
-    * Cuerpo
+    #### La estructura es
+``` 
+    tipo: asunto #id
+
+    cuerpo
+```
+
       * tipo
-      * feat (nueva funcionalidad)
-      * fix (corrección de bugs)
-      * research (incorporación de código experimental, puede ser no funcional)
-      * refactor (refactorización de código)
-      * docs (actualización de documentación)
-      * test (incorporación o modificación de tests)
-      * conf (modificación de archivos de configuración)
-      * other (por si hay algo que no encaje)
+        * feat (nueva funcionalidad)
+        * fix (corrección de bugs)
+        * research (incorporación de código experimental, puede ser no funcional)
+        * refactor (refactorización de código)
+        * docs (actualización de documentación)
+        * test (incorporación o modificación de tests)
+        * conf (modificación de archivos de configuración)
+        * other (por si hay algo que no encaje)
 
       * asunto
-      * Consiste en una breve descripción del problema que se ha tratado y que debe de comenzar con un verbo en participio. 
-      * Se referenciará la issue correspondiente (en caso de existir) tal que: `#<ID_issue>`
+        * Consiste en una breve descripción del problema que se ha tratado y que debe de comenzar con un verbo en participio. 
+        * Se referenciará la issue correspondiente (en caso de existir) tal que: `#<ID_issue>`
 
       * cuerpo (opcional)
-      * Se utilizará en caso de que el asunto no sea suficientemente descriptivo.
+        * Se utilizará en caso de que el asunto no sea suficientemente descriptivo.
 
-      * Ejemplo
-      * conf : Actualizado docker-compose.yml #1
+      * Ejemplo --> conf : Actualizado docker-compose.yml #1
       
   * ### Acuerdo 2023-01-03: La gestión de incidencias seguirá el formato propuesto en la siguiente plantilla:
     * Nombre de la issue: CI-[Tipo]-Descripción_breve
