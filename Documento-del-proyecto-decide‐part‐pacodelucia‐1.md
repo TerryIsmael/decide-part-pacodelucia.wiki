@@ -5,9 +5,9 @@
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Arriaza Arriaza, Daniel](https://github.com/darkgigi) | HH | XX | YY | ZZ | II | Descripción breve 
-[Barrera García, Ismael](https://github.com/TerryIsmael) | 120 | 41 | YY | ZZ | II | Frontend administrador: home, votaciones, preguntas, autoridades, censos, usuarios, datos de usuario, votos, mixnet. Integración de importación de censos y configuración inicial de frontend.
+[Barrera García, Ismael](https://github.com/TerryIsmael) | 120 | 44 | YY | ZZ | II | Frontend administrador: home, votaciones, preguntas, autoridades, censos, usuarios, datos de usuario, votos, mixnet. Integración de importación de censos y configuración inicial de frontend.
 [González Castillero, Rafael](https://github.com/rafgoncas1) | 120 | XX | YY | 8 | 7 | Login, Home, 404, Navbar, Proceso votación y encriptado, custom_runner.py, Workflow, Docker 
-[Márquez Soldán, María](https://github.com/marmarsol4) | 120 | 46 | YY | ZZ | II | Frontend administrador: home, votaciones, preguntas, autoridades, censos, usuarios, datos de usuario, votos, mixnet. Integración de importación de censos y configuración inicial de frontend.
+[Márquez Soldán, María](https://github.com/marmarsol4) | 120 | 50 | YY | ZZ | II | Frontend administrador: home, votaciones, preguntas, autoridades, censos, usuarios, datos de usuario, votos, mixnet. Integración de importación de censos y configuración inicial de frontend.
 [Morato Navarro, Juan Carlos](https://github.com/juamornav3) | 82 | 26 | 1257 | 06 | 06 | Implementación para modelo de votaciones por preferencia 
 [Morato Navarro, Olegario](https://github.com/olemornav) | 80 | 33 | 1149 | 07 | 06 | Implementación de modelo para votaciones Sí/No  
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
