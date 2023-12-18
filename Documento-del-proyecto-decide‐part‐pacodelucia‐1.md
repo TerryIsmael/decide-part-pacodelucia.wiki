@@ -15,12 +15,12 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 \* Nota: Los miembros Ismael Barrera García y María Márquez Soldán han hecho commits conjuntos dada la imposibilidad de uno de los miembros de trabajar de forma correcta sobre la máquina virtual.
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
-  * Horas: número de horas empleadas en el proyecto
-  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-  * Test: solo contar los test realizados por el equipo nuevos
-  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+  * Horas: Número de horas empleadas en el proyecto
+  * Commits: Sólo contar los commits hechos por miembros del equipo, no lo commits previos
+  * LoC (líneas de código): Sólo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
+  * Test: Sólo contar los test realizados por el equipo nuevos
+  * Issues: Sólo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
+  * Incremento: Principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 ### Integración con otros equipos
 
