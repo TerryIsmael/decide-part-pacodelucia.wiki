@@ -12,7 +12,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Morato Navarro, Olegario](https://github.com/olemornav) | 80 | 33 | 1149 | 07 | 06 | Implementación de modelo para votaciones Sí/No  
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
-* Nota: Los miembros Ismael Barrera García y María Márquez Soldán han hecho commits conjuntos dada la imposibilidad de uno de los miembros de trabajar de forma correcta sobre la máquina virtual.
+\* Nota: Los miembros Ismael Barrera García y María Márquez Soldán han hecho commits conjuntos dada la imposibilidad de uno de los miembros de trabajar de forma correcta sobre la máquina virtual.
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
