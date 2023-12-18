@@ -4,12 +4,12 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Alcobendas Santos, José Javier](https://github.com/JoseJavierAlcobendas) | HH | XX | YY | ZZ | II | Descripción breve 
-[Lorenzo Casas, Angel](https://github.com/anglorcas) | HH | XX | YY | ZZ | II | Estudio de datos
-[Ruiz Aguilar, Pedro Jesús](https://github.com/PedroRuizAguilar) | HH | XX | YY | ZZ | II | Descripción breve
-[Ruiz Jurado, Ismael](https://github.com/IsmaelRuizJurado) | HH | XX | YY | ZZ | II | Descripción breve 
-[Sánchez San José, Iván](https://github.com/Yuuta094) | HH | XX | YY | ZZ | II | Pintado de gráficas
-[Sosa Corral, Alejando](https://github.com/AleSosa13) | HH | 13 | 321 | 06 | II | Registro de usuarios y página de registro
+[Alcobendas Santos, José Javier](https://github.com/JoseJavierAlcobendas) | HH | 31 | 483  | 8 | 3 | Registro de usuarios y página de registro
+[Lorenzo Casas, Angel](https://github.com/anglorcas) | HH | 13 | 268 | 2 | 6 | Estudio de datos 
+[Ruiz Aguilar, Pedro Jesús](https://github.com/PedroRuizAguilar) | 35:20:34 | 13 | 226  | 6 | 9 | Estadística de votación
+[Ruiz Jurado, Ismael](https://github.com/IsmaelRuizJurado) | HH | 10 | 118  | 6 | 4 | Estadística de votación 
+[Sánchez San José, Iván](https://github.com/Yuuta094) | 33:50:02 | 22 | 304 | 6 | 6 | Pintado de gráficas
+[Sosa Corral, Alejando](https://github.com/AleSosa13) | HH | 13 | 321 | 6 | 3 | Registro de usuarios y página de registro
 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
@@ -27,9 +27,9 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * [decide-part-pacodelucia-3](https://github.com/nombredeusuariodegithub): la integración realizada se basa en la dependencia entre la funcionalidad de censo y nuestras interfaces y votaciones nuevas. 
 
 
-## Resumen ejecutivo (800 palabras aproximadamente)
 
-## Palabras clave: Autentificación, registro, inicio de sesión, datos, estadísticas, gráfica, tests 
+
+## Palabras clave: Autentificación, registro, inicio de sesión, datos, estadísticas, gráfica, tests
 
 El proyecto realizado por el equipo decide-part-pacodelucia-2 durante el desarrollo de la asignatura de EGC se ha centrado en el subsistema de Autentificación y pintado de gráficas:
 
@@ -37,6 +37,27 @@ El proyecto realizado por el equipo decide-part-pacodelucia-2 durante el desarro
 * Registro de usuarios. Formulario de registro que crea nuevos usuarios
 * Pintado de gráficas y estudio de datos (F) (2 Personas)
 * Mostrar información relevante en tiempo real, como el número de votos, porcentaje del censo, estadísticas de votantes, según perfiles, etc. (F) (2 Personas) 
+
+## Resumen ejecutivo
+
+El proyecto llevado a cabo por el equipo "decide-part-pacodelucia-2" como parte del desarrollo de la asignatura de EGC (Entornos Gráficos de Computadoras) se enfocó en dos áreas clave: Autenticación, Estadísticas y Visualización de Datos a través de gráficas. Este proyecto se centró en mejorar la experiencia del usuario en términos de seguridad y proporcionar información visualmente atractiva y útil en tiempo real.
+
+### **Autenticación por Email y Registro de Usuarios:**
+
+El componente de autenticación por correo electrónico fue una de las prioridades del equipo. Esta función permite a los usuarios autenticarse de manera segura a través de sus direcciones de correo electrónico. La autenticación por correo electrónico es una medida efectiva para garantizar la seguridad y la integridad del sistema, y se espera que mejore la confianza de los usuarios en la plataforma.
+
+El formulario de registro, otra parte fundamental del proyecto, posibilita la creación de nuevos usuarios de manera eficiente. Este formulario se diseñó con la finalidad de recopilar la información necesaria para garantizar la identidad del usuario y proporcionar un acceso seguro al sistema. Un proceso de registro efectivo es esencial para garantizar que solo usuarios legítimos tengan acceso a la plataforma, contribuyendo así a la integridad del sistema.
+
+### **Pintado de Gráficas y Estudio de Datos:**
+
+El segundo enfoque del equipo fue el pintado de gráficas y el estudio de datos en tiempo real. Dos personas se encargaron de esta tarea crucial, que tenía como objetivo principal mejorar la presentación visual de la información y proporcionar datos relevantes de manera clara y comprensible.
+
+### **Estadísticas en tiempo real:**
+
+El equipo trabajó en mostrar información en tiempo real, como el número de votos, el porcentaje del censo, estadísticas de votantes, entre otros datos relevantes. Esta función es esencial para ofrecer a los usuarios una visión instantánea y actualizada del estado de la plataforma. Además, se destacó el enfoque de estadísticas según perfiles, brindando a los usuarios la capacidad de ver datos específicos que se alinean con sus intereses y roles en la plataforma.
+
+La visualización de datos a través de gráficas no solo mejora la estética de la plataforma, sino que también facilita la interpretación de información compleja. Las gráficas se utilizaron como una herramienta efectiva para representar datos de manera visualmente atractiva, permitiendo a los usuarios comprender fácilmente las tendencias y patrones en los datos presentados.
+
 
 
 ***
@@ -134,9 +155,25 @@ Con los cambios mencionados anteriormente su máquina podrá levantar el servido
 ***
 ### Propuesta de cambio.
 
-----
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
-----
+Se propone como ejercicio la creación de un nuevo tipo de estadística que mida el tiempo entre votaciones y que tenga interacción con el módulo Visualizer. Para llevar a cabo esta tarea, se pueden seguir los siguientes pasos:
+
+1. Crear una rama en el repositorio de tipo Epic que contenga todas las ramas relacionadas con la nueva funcionalidad. Esto puede hacerse desde GitHub o ejecutando el comando "git checkout -b rama_nueva".
+
+2. Crear una nueva rama de tipo Feat para añadir las nuevas funcionalidades y los tests. Este proceso es similar al paso 1.
+
+3. Abrir el entorno de desarrollo, se recomienda Visual Studio Code por comodidad.
+
+4. Dentro del entorno, buscar el módulo Visualizer para crear las nuevas clases necesarias para la estadística de tiempo entre votaciones. Estas clases serán esenciales para el nuevo tipo de estadística.
+
+5. Tras crear los módulos, realizar migraciones en la base de datos utilizando los comandos "./manage.py makemigrations" y "./manage.py migrate".
+
+6. Ejecutar "./manage.py runserver" para comprobar que las nuevas estadísticas ya se pueden crear, aunque aún faltan funciones para su correcto funcionamiento.
+
+7. Crear la función en views.py que recoja los datos de la nueva estadística haga las operaciones y pase los resultados al fronted  
+
+8. Crear plantillas HTML para el módulo Visualizer que muestren los resultados de las estadísticas en una tabla simple.
+
+Una vez completadas las funcionalidades, agregar los cambios con "git add .", realizar un commit con "git commit -m "mensaje"" y enviar los cambios al repositorio con "git push".
 
 
 ***
