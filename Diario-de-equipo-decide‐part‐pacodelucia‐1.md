@@ -78,27 +78,26 @@
     * Nombre de la issue: CI-[Tipo]-Descripción_breve
     * Debe ser único. 
     * Descripción: 
-    * Descripción breve del fallo.
-    * Configuración utilizada.
-    * Lugar del fallo o cambio (módulo). 
-    * Pasos para reproducirlo para fallos.
-    * Información adicional, si procede.
-    * Prioridad de la incidencia: 1 – 5
-    * Estado en la que se encuentra: 
-    * Abierto
-    * En progreso
-    * Revisión
-    * Cerrada
-    * Tipo de incidencia [Solo va en el título]:
-    * Bugs: BUG
-    * Solicitudes de funcionalidad: FEAT
-    * Problemas de interfaz de usuario: INTERFACE
-    * Problemas de integración: INTEGRATION
-    * Rol:
-    * Programador
-    * DevOps
-    * Tester
- 
+      * Descripción breve del fallo.
+      * Configuración utilizada.
+      * Lugar del fallo o cambio (módulo). 
+      * Pasos para reproducirlo para fallos.
+      * Información adicional, si procede.
+      * Prioridad de la incidencia: 1 – 5
+      * Estado en la que se encuentra: 
+        * Abierto
+        * En progreso
+        * Revisión
+        * Cerrada
+      * Tipo de incidencia [Solo va en el título]:
+        * Bugs: BUG
+        * Solicitudes de funcionalidad: FEAT
+        * Problemas de interfaz de usuario: INTERFACE
+        * Problemas de integración: INTEGRATION
+      * Rol:
+        * Programador
+        * DevOps
+        * Tester
 
 ## ACTA 2023-02
 * ### Asistentes: Daniel Arriaza Arriaza, Ismael Barrera García, Rafael González Castillero, María Márquez Soldán, Juan Carlos Morato Navarro y Olegario Morato Navarro.
