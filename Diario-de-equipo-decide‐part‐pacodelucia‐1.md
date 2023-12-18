@@ -53,7 +53,6 @@
     tipo: asunto #id
 
     cuerpo
-```
 
       * tipo
         * feat (nueva funcionalidad)
@@ -73,6 +72,7 @@
         * Se utilizará en caso de que el asunto no sea suficientemente descriptivo.
 
       * Ejemplo --> conf : Actualizado docker-compose.yml #1
+```
       
   * ### Acuerdo 2023-01-03: La gestión de incidencias seguirá el formato propuesto en la siguiente plantilla:
     * Nombre de la issue: CI-[Tipo]-Descripción_breve
