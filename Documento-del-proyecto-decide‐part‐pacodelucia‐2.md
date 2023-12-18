@@ -9,7 +9,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Ruiz Aguilar, Pedro Jesús](https://github.com/PedroRuizAguilar) | HH | XX | YY | ZZ | II | Descripción breve
 [Ruiz Jurado, Ismael](https://github.com/IsmaelRuizJurado) | HH | XX | YY | ZZ | II | Descripción breve 
 [Sánchez San José, Iván](https://github.com/Yuuta094) | HH | XX | YY | ZZ | II | Pintado de gráficas
-[Sosa Corral, Alejando](https://github.com/AleSosa13) | HH | XX | YY | ZZ | II | Descripción breve
+[Sosa Corral, Alejando](https://github.com/AleSosa13) | HH | 13 | 293 | 06 | II | Registro de usuarios y página de registro
 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
