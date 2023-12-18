@@ -179,6 +179,4 @@ Una vez completadas las funcionalidades, agregar los cambios con "git add .", re
 ***
 ### Conclusiones y trabajo futuro
 
-----
-Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
-----
+En conclusión para nuestro equipo decide-part-pacodelucia-2, es relevante destacar la implementación exitosa de todas las funcionalidades, incluido el despliegue, y gestión efectiva del repositorio. Sin embargo, como áreas de mejora, sería beneficioso aumentar el empeño en la gestión de la comunicación con los otros grupos que participaron en el proyecto, ya que se experimentaron dificultades durante el desarrollo y dificultades a la hora de integrarnos con otros equipos debido a esta carencia de comunicación. No obstante, en nuestra opinión, hemos realizado un gran trabajo adaptándonos a nuestros dos equipos compañeros.
