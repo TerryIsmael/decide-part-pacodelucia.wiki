@@ -16,4 +16,4 @@ decide-part-pacodelucia-1
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/TerryIsmael/decide-part-pacodelucia) 
-* [sistema desplegado] falta enlace
+
