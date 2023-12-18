@@ -46,7 +46,7 @@ La implementación del frontend con Vue implicó varios problemas de configuraci
 
 Adicionalmente, el proyecto permitió al equipo adquirir un conocimiento profundo de los procesos relacionados con la integración continua, una habilidad valiosa en el desarrollo de software. La separación del frontend y backend, llevando a cabo la integración de dos proyectos, representó una propuesta innovadora que se aparta de las convenciones presentadas en clases, mostrando la capacidad del equipo para pensar creativamente y aplicar conceptos aprendidos de manera práctica.
 
-En los siguientes apartados de este documento, se explorarán en detalle los diferentes elementos que componen el sistema Decide, incluyendo configuraciones utilizadas, procesos de desarrollo específicos, lecciones aprendidas durante el proyecto, y conclusiones extraídas. Este proyecto ha sido una experiencia educativa valiosa que ha permitido al equipo aplicar y ampliar sus conocimientos en el desarrollo de software, integración continua y mejora de sistemas existentes.
+En los siguientes apartados de este documento, se explorarán en detalle los diferentes elementos que componen el sistema Decide, incluyendo configuraciones utilizadas, procesos de desarrollo específicos, lecciones aprendidas durante el proyecto, y conclusiones extraídas. Este proyecto ha sido una experiencia educativa enriquecedora que ha permitido al equipo aplicar y ampliar sus conocimientos en el desarrollo de software, integración continua y mejora de sistemas existentes.
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 
