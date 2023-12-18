@@ -25,7 +25,7 @@
 * ### Asistentes: Daniel Arriaza Arriaza, Ismael Barrera García, Rafael González Castillero, María Márquez Soldán, Juan Carlos Morato Navarro y Olegario Morato Navarro.
 * ### Acuerdos tomados:
   * ### Acuerdo 2023-01-01: La gestión de código del repositorio se hará conforme se describe a continuación:
-    * #### Para tablero de GitHub (decide-part-pacodelucia-X) para que seguir todos el mismo formato: 
+    * #### Para tablero de GitHub (decide-part-pacodelucia-X) para seguir todos el mismo formato: 
 
     * Cada equipo tiene su propio tablero, va a servir para todos los milestones. 
     * Nomenclatura de este tipo:
