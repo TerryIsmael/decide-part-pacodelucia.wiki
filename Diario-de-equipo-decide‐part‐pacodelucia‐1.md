@@ -77,7 +77,7 @@
   * ### Acuerdo 2023-01-03: La gestión de incidencias seguirá el formato propuesto en la siguiente plantilla:
     * Nombre de la issue: CI-[Tipo]-Descripción_breve
     * Debe ser único. 
-    * Tipo de incidencia [Solo va en el título]:
+    * Tipo de incidencia:
       * Bugs: BUG
       * Solicitudes de funcionalidad: FEAT
       * Problemas de interfaz de usuario: INTERFACE
