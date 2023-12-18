@@ -52,7 +52,7 @@ En los siguientes apartados de este documento, se explorarán en detalle los dif
 
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
-En el siguiente apartado, abordaremos de manera detallada una posible descripción del sistema en el que se ha estado tabajando como decide-part-pacodelucia-1. Para ello, se explicará el sistema desde un punto funcional y arquitectónico, seguido de una descripción técnica de sus componentes, terminando con la relación de los mismos con el resto de subsistemas.
+En el siguiente apartado, abordaremos de manera detallada una posible descripción del sistema en el que se ha estado trabajando como decide-part-pacodelucia-1. Para ello, se explicará el sistema desde un punto funcional y arquitectónico, seguido de una descripción técnica de sus componentes, terminando con la relación de los mismos con el resto de subsistemas.
 
 El sistema es una versión eductiva cuya funcionalidad está basada en el voto electrónico, al cual se le han aplicado cambios para practicar lo visto en clases de la asignatura "Evaluación y gestión de la configuración"(EGC). Cabe destacar de que se trata de un software libre y público con código disponible en github y está basado en [agora-voting](https://github.com/agoravoting).
 
