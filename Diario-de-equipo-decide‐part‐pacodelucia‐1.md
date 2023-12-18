@@ -48,6 +48,7 @@
 
   * ### Acuerdo 2023-01-02: Para la gestión de commits se seguirá el formato propuesto a continuación:
     #### La estructura es
+
 ``` 
     tipo: asunto #id
 
