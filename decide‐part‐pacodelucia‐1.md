@@ -1,6 +1,6 @@
 decide-part-pacodelucia-1
 
-* Grupo 1 
+* Grupo 3
 * Curso escolar: 2023/2024
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del equipo 
