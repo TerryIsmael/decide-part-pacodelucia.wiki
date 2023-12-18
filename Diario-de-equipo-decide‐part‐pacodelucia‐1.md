@@ -35,18 +35,16 @@
       * Tipos: Epic o Feat. Se ponen mediante labels de GitHub con ese valor
 
     * #### Ejemplo:
-    * [G1] 1 Interfaz mejorada para votar (pongamos que en Github se le pone la id #1, con label Epic)
-    * [G1] 1.01 Enrutamiento (pongamos que en Github se le pone la id #2, con label Feat)
+      * [G1] 1 Interfaz mejorada para votar (pongamos que en Github se le pone la id #1, con label Epic)
+      * [G1] 1.01 Enrutamiento (pongamos que en Github se le pone la id #2, con label Feat)
 
     * #### Nomenclatura de ramas:
-    * TipoRama/IdGitHub-NombreIssue
-    * Tipo de ramas: Epic, Feat, Hotfix
+      * TipoRama/IdGitHub-NombreIssue
+      * Tipo de ramas: Epic, Feat, Hotfix
 
     * #### Ejemplo:
-    * Epic/1-Interfaz mejorada para votar
-    * Feat/2-Enrutamiento
-
-    * Reaccionad si estáis de acuerdo y si no os parece, dad vuestra propuesta completa. El M2 es la semana que viene y deberíamos empezar ya porque hay que llevar un 60% de las funcionalidades hechas de cada grupo.
+      * Epic/1-Interfaz mejorada para votar
+      * Feat/2-Enrutamiento
 
   * ### Acuerdo 2023-01-02: Para la gestión de commits se seguirá el formato propuesto a continuación:
     * #### La estructura es --> tipo: asunto #id
