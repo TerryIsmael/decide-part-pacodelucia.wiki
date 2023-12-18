@@ -118,6 +118,7 @@ En este apartado se explicará el entorno utilizado para desarrollar los cambios
 Respecto al entorno de desarrollo se ha usado python 3.10 y las siguientes dependencias descritas en el archivo [requirements.txt](https://github.com/TerryIsmael/decide-part-pacodelucia/blob/develop/requirements.txt):
 
 * Django==4.1
+* pytest==7.3.0
 * pycryptodome==3.15.0
 * djangorestframework==3.14.0
 * django-cors-headers==3.13.0
@@ -129,7 +130,14 @@ Respecto al entorno de desarrollo se ha usado python 3.10 y las siguientes depen
 * django-nose==1.4.6
 * django-rest-swagger==2.2.0
 * selenium==4.7.2
+* dj_database_url==2.1.0
 * pynose==1.4.8
+* whitenoise==6.5.0
+* gunicorn==21.2.0
+* numpy==1.24.4
+* pandas==2.0.3
+* ldap3==2.9.1
+* openpyxl==3.1.2
 * python-decouple==3.8
 
 Como IDE el equipo ha usado Visual Studio Code dadas las ventajas que ofrece con respecto a otros IDE similares, ya que simplemente se deben instalar las extensiones necesarias para trabajar con python y otras muy útiles para poder realizar trabajo colaborativo, pues han permitido programar más rápido en tareas que se asignaron por parejas además de facilitar la solución de errores al poder participar más de una persona al mismo tiempo. La versión de Decide  contenía únicamente un backend mientras que la versión de decide-part-pacodelucia posee un backend y un frontend con lo que la configuración por defecto para levantar decide se ha visto afectada.
