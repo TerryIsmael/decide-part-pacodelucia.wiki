@@ -17,7 +17,7 @@
 * Total de reuniones presenciales: 0
 * Total de reuniones virtuales: 2
 * Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones virtuales: 4
+* Total de tiempo empleado en reuniones virtuales: 4 horas
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2023-01
