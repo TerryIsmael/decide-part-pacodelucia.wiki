@@ -1,5 +1,5 @@
 
-#decide-part-pacodelucia-1
+# decide-part-pacodelucia-1
 
 * Grupo 3
 * Curso escolar: 2023/2024
