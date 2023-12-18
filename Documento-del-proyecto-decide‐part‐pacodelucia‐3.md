@@ -5,7 +5,7 @@
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Galeano de Paz, Guillermo](https://github.com/guigalde) | HH | XX | YY | ZZ | II | Descripción breve 
-[Pérez Romero, Lucía](https://github.com/Lucperrom) | HH | XX | YY | ZZ | II | Filtrado de censo
+[Pérez Romero, Lucía](https://github.com/Lucperrom) | 64 | 10 |  1,228 ++    751 -- | 11 | 3 | Filtrado de censo, integración con decide-part-pacodelucia1
 [Roldán García, Miguel Ángel](https://github.com/Miguel-Angel-Roldan-Garcia) | HH | XX | YY | ZZ | II | Importación/Exportación de censo. Render
 [Romero González, Juan](https://github.com/juanrg8) | HH | XX | YY | ZZ | II | Censos con preferencia y reutilización de censo 
 [Urquijo Martínez, Álvaro](https://github.com/Alvurqmar) |  |  | |  |  |  Descripción breve
@@ -163,7 +163,7 @@ Ejemplo -> conf : Actualizado docker-compose.yml #1
 **Con las políticas establecidas, se procedió a la asignación de tareas del equipo decide-part-pacodelucia-3:** <br>
 Guillermo Galeano de Paz -> Paralelización de Mixnet <br>
 Lucía Pérez Romero -> Filtrado de censo, integración con decide-part-pacodelucia1 <br>
-Miguel Ángel Roldán García -> Importación de censo en LDAP, excel y exportación, despliegue con docker. <br>
+Miguel Ángel Roldán García -> Importación de censo en LDAP, excel y exportación, despliegue con render. <br>
 Juan Romero González -> Reutilización de censo para diferentes votaciones <br>
 Álvaro Urquijo Martínez -> En un principio se iba a encargar de la reutilización de censo, una vez abandonó el proyecto esta tarea se reasignó a Juan Romero. <br>
 
