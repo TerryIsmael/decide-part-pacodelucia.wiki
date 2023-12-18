@@ -1,6 +1,6 @@
 decide-part-pacodelucia-1
 
-* grupo 1 
+* Grupo 1 
 * Curso escolar: 2023/2024
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del equipo 
@@ -15,6 +15,6 @@ decide-part-pacodelucia-1
 | [Morato Navarro, Olegario](https://github.com/olemornav) | 10 |
 
 ## Enlaces de interés:
-* [repositorio de código](https://github.com/TerryIsmael/decide-part-pacodelucia) 
-* [sistema desplegado](https://loquesea.com.es) 
+* [Repositorio de código](https://github.com/TerryIsmael/decide-part-pacodelucia) 
+* [Sistema desplegado](https://loquesea.com.es) 
 
