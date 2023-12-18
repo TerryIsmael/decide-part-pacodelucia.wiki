@@ -27,7 +27,7 @@
   * ### Acuerdo 2023-01-01: La gestión de código del repositorio se hará conforme se describe a continuación:
     * #### Para tablero de GitHub (decide-part-pacodelucia-X) para que sigamos todos el mismo formato: 
 
-    * Cada equipo tiene su propio tablero, va a servir para los dos milestones. 
+    * Cada equipo tiene su propio tablero, va a servir para todos los milestones. 
     * Nomenclatura de este tipo:
     * [GX] Id Descripción_sin_verbo
     * X es el grupo de Paco de Lucía, para identificar en la sección de issues bien qué tareas son de cada grupo
