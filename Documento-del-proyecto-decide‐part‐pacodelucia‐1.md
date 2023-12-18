@@ -157,8 +157,9 @@ El proceso que se debe realizar para configurar el entorno correctamente y permi
         * ./manage.py migrate
       * Creamos un super usuario para acceder al panel de administración de admin:
         * ./manage.py createsuperuser
-      * Creamos nuestro archivo local_settings.py a la altura del archivo [local_settings.example.py](https://github.com/TerryIsmael/decide-part-pacodelucia/blob/develop/decide/local_settings.example.py) creado como referencia para ajustarlo a nuestra propia configuración. Concretamente cambiaremos los sigiuentes campos:
+      * Creamos nuestro archivo local_settings.py a la altura del archivo [local_settings.example.py](https://github.com/TerryIsmael/decide-part-pacodelucia/blob/develop/decide/local_settings.example.py) creado como referencia para ajustarlo a nuestra propia configuración. Concretamente cambiaremos los siguientes campos:
 
+```
       BASEURL = 'http://10.5.0.1:8000'
       APIS = {
       'authentication': BASEURL,
@@ -183,6 +184,8 @@ El proceso que se debe realizar para configurar el entorno correctamente y permi
         'HOST': 'db',
         'PORT': '5432',
       }
+```
+
       * Utilizamos el archivo [.env.example](https://github.com/TerryIsmael/decide-part-pacodelucia/blob/develop/decide/.env.example) para crear nuestro archivo .env .
 3. Ejecutar el proyecto:
       * ./manage.py runserver
