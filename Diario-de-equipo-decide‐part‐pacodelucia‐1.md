@@ -29,7 +29,7 @@
 
     * Cada equipo tiene su propio tablero, va a servir para todos los milestones. 
     * Nomenclatura de este tipo:
-      *  [GX] Id Descripción_sin_verbo
+      *  \[GX] Id Descripción_sin_verbo
       *  X es el grupo de Paco de Lucía, para identificar en la sección de issues bien qué tareas son de cada grupo
       *  Id el que decidido internamente
       * Tipos: Epic o Feat. Se ponen mediante labels de GitHub con ese valor
