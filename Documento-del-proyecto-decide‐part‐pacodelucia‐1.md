@@ -54,7 +54,7 @@ Se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 
 En el siguiente apartado, abordaremos de manera detallada una posible descripción del sistema en el que se ha estado trabajando como decide-part-pacodelucia-1. Para ello, se explicará el sistema desde un punto funcional y arquitectónico, seguido de una descripción técnica de sus componentes, terminando con la relación de los mismos con el resto de subsistemas.
 
-El sistema es una versión eductiva cuya funcionalidad está basada en el voto electrónico, al cual se le han aplicado cambios para practicar lo visto en clases de la asignatura "Evaluación y gestión de la configuración"(EGC). Cabe destacar de que se trata de un software libre y público con código disponible en github y está basado en [agora-voting](https://github.com/agoravoting).
+El sistema es una versión eductiva cuya funcionalidad está basada en el voto electrónico, al cual se le han aplicado cambios para practicar lo visto en clases de la asignatura "Evaluación y gestión de la configuración" (EGC). Cabe destacar de que se trata de un software libre y público con código disponible en GitHub y está basado en [agora-voting](https://github.com/agoravoting).
 
 En su arquitectura, podemos destacar que decide cuenta con módulos independientes conectados mediante API, lo cual nos permite no depender de un solo lenguaje com Python, además de darnos la posibilidad de distribuir la carga en diferentes máquinas y paralelizar tareas entre los miembros del equipo. Dichos módulos son los siguientes:
 * base: se trata del módulo principal por defecto del framework de Django, el cual contiene funcionalidades comunes al resto de módulos.
