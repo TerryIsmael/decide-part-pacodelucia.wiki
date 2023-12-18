@@ -103,16 +103,19 @@
 * ### Asistentes: Daniel Arriaza Arriaza, Ismael Barrera García, Rafael González Castillero, María Márquez Soldán, Juan Carlos Morato Navarro y Olegario Morato Navarro.
 * ### Acuerdos tomados:
   * ### Acuerdo 2023-02-01: las tareas a realizar quedan repartidas de la siguiente forma:
-    * Implementar una interfaz mejorada con tecnología javascript moderna,
-    * React, angular, etc. (M) para votar (podemos añadir la interfaz de votación si / no y preferencia) 
-    *  Subtareas:
-       *  Crear el enrutamiento y las funciones asociadas - Dani
-       *  Crear la página web, implementar reactividad - Rafa
-    * Implementar una interfaz mejorada con tecnología javascript moderna, React, angular, etc. (M) para administración  - María / Ismael
-    * Subtareas:
-      * Crear el enrutamiento y las funciones asociadas
-      * Crear la página web, implementar reactividad
+    * Implementar una interfaz mejorada con Vue para votar
+      *  Encargados:
+         *  Daniel Arriaza Arriaza
+         *  Rafael González Castillero
+    * Implementar una interfaz mejorada con Vue para administración
+      * Encargados:
+        * Ismael Barrera García
+        * María Márquez Soldán
 
-    * Definición/Administración Votación Sí/No (M) - Olegario
-    * Definición/Administración Votación por preferencia, definir una ordenación (M) - JC
-    * URL de votación configurable/personalizable - Rafa  
+    * Definición/Administración Votación Sí/No
+      * Encargados:
+        * Olegario Morato Navarro
+
+    * Definición/Administración Votación por preferencia, definir una ordenación
+      * Encargados:
+        * Juan Carlos Morato Navarro
