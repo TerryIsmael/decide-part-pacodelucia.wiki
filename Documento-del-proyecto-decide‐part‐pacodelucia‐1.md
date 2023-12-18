@@ -24,8 +24,8 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ### Integración con otros equipos
 
-* [decide-part-pacodelucia-2](https://github.com/nombredeusuariodegithub): el equipo ha realizado diferentes métodos de inicio de sesión para incluir en la solución final del proyecto. 
-* [decide-part-pacodelucia-3](https://github.com/nombredeusuariodegithub): la integración realizada se basa en la dependencia entre la funcionalidad de censo y nuestras interfaces y votaciones nuevas. 
+* [decide-part-pacodelucia-2](https://github.com/nombredeusuariodegithub): El equipo ha realizado diferentes métodos de inicio de sesión para incluir en la solución final del proyecto. 
+* [decide-part-pacodelucia-3](https://github.com/nombredeusuariodegithub): La integración realizada se basa en la dependencia entre la funcionalidad de censo y nuestras interfaces y votaciones nuevas. 
 
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
