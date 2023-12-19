@@ -28,11 +28,11 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * [decide-part-pacodelucia-3](https://github.com/nombredeusuariodegithub): La integración realizada se basa en la dependencia entre la funcionalidad de censo y nuestras interfaces y votaciones nuevas. 
 
 
-## Resumen ejecutivo
+# Resumen ejecutivo
 
-## Palabras clave:
+# Palabras clave:
 
-# Integración continua, sistema de votos, desarrollo, frontend, workflow, arquitectura
+### Integración continua, sistema de votos, desarrollo, frontend, workflow, arquitectura
 
 El proyecto realizado por el equipo decide-part-pacodelucia-1 durante el desarrollo de la asignatura de EGC ha sido un ejercicio integral que abarcó desde la simulación del proceso de integración continua hasta la mejora sustancial del sistema Decide, un sistema de votaciones basado en el framework Django. Este informe proporciona un resumen detallado de las contribuciones y logros del equipo en este proyecto.
 
