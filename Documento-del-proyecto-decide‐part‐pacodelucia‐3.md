@@ -54,11 +54,13 @@ Así mismo da la opción de hacer un estudio donde se puedan sacar conclusiones 
 
 Una vez se implemente la funcionalidad necesaria para poder crear, actualizar y filtrar por las características, todas ellas se testean antes de subirlo a la épica correspondiente, para asegurarse de que todo lo que se sube a dicha rama funciona correctamente. 
 
-### *A continuación se comentará sobre el apartado de reutilización de censo para votaciones y censos de preferencia:*
+### *A continuación se comentará sobre el apartado de reutilización de censo para votaciones, censos de preferencia y censos de si o no:*
 
 Debido al nuevo tipo de votación, las votaciones de preferencia, se ha propuesto la creación de un nuevo tipo de censo, los censos de preferencia. Al ser un tipo nuevo de votación, es necesario diferenciar los censos para distintos tipos de votaciones, por lo que la creación y uso de estos nuevos censos es necesaria para el uso de estas nuevas votaciones.
 
 Además, con el objetivo de acelerar el proceso de creación de censos, se ha decidido implementar la función de poder reutilizar censos creados para otras votaciones. Gracias a esta funcionalidad, al crear una nueva votación el tiempo empleado en la creación de nuevos censos ha sido reducido considerablemente, y los pasos para esto se simplifican al ser simplemente seleccionar una votación existente y una votación objetivo.
+
+Debido al nuevo tipo de votación, las votaciones de si o no, se ha propuesto la creación de un nuevo tipo de censo, los censos de si o no. Al ser un tipo nuevo de votación, es necesario diferenciar los censos para distintos tipos de votaciones, por lo que la creación y uso de estos nuevos censos es necesaria para el uso de estas nuevas votaciones.
 
 ### *Seguidamente se hablará de los apartados relacionados con la importación y exportación:*
 
@@ -67,7 +69,7 @@ Si se usara decide como un sistema real, donde se crean votaciones en las que va
 Este proceso garantiza que pueda llegar a automatizarse la creación de censos a gran escala en un futuro o incluso la importación de datos desde otros sistemas diferentes a decide, siempre que sus usuarios puedan traducirse de alguna forma a los de decide. Además, se habilita también la opción de reutilizar completamente el censo de una votación, mediante una exportación y más tarde una importación.
 
 ### *Para finalizar se explicará sobre los incrementos en el apartado de Mixnet:*
-
+El módulo mixnet teniendo una gran cantidad de tareas CPU-Bond y bucles for en sus métodos, es un buen objetivo para realizar paralelización y optimización. Para ello he hecho uso de la librería de python multiprocessing y del método pool. Usando esto, cada bucle for en el que se ha podido, se ha convertido en un método separado que es llamado por poo.map() haciendo que el argumento que se le pasa se vaya evaluando por el método repartiendo esto en diferentes procesos. Esto deja fuera a dos métodos del archivo mixnet.py cuyos argumentos eran claves de El Gamal y no eran picklable, lo que imposibilita la paralelización.
 
 En las secciones siguientes de este informe, se examinarán minuciosamente los distintos componentes que conforman el sistema Decide. Esto abarcará configuraciones empleadas, procedimientos de desarrollo particulares, enseñanzas adquiridas durante la ejecución del proyecto, y las deducciones resultantes. Este proyecto ha resultado ser una experiencia educativa enriquecedora que instruyó al equipo para aplicar y ampliar sus conocimientos en el ámbito del desarrollo de software, el perfeccionamiento de sistemas preexistentes y la integración continua.
 
@@ -112,9 +114,13 @@ Para finalizar se han hecho tests que prueban al 100% todo el código añadido t
 
 Este apartado tiene dependencia con el grupo decide-part-pacodelucia-1 ya que ellos se encargan de programar el frontend necesario para poder utilizar el filtrado añadido. 
 
-### *A continuación se comentará sobre el apartado de reutilización de censo para votaciones y censos de preferencia:*
+### *A continuación se comentará sobre el apartado de reutilización de censo para votaciones, censos de preferencia y censos de si o no:*
 
 Al existir un nuevo tipo de votación, ha sido necesario crear un nuevo tipo de censo, los censos de preferencia. Para la creación de los mismos, se ha creado un modelo en el models.py de la aplicación census, mediante una clase llamada CensusPreference, la cual contiene dos atributos, voting_preference_id que hace referencia a la id de la votación de preferencia, y voter_id, que se refiere a la id del votante perteneciente a esa votación. 
+
+A petición de los miembros del grupo decide-part-pacodelucia-1 que querían hacer un tipo de votación nuevo para votaciones de si o no, decidí hacer un nuevo tipo de censo para estas votaciones. Este nuevo tipo de censo ha sido creado haciendo una nueva versión del censo original en el que se cambiaban aspectos clave de estos para adaptarlo a las necesidades del otro grupo. La clase CensusYesNo contiene dos atributos voter_id y voting_yesno_id, siendo este último el que sirve de relación con las votaciones de si o no hechas por el grupo decide-part-pacodelucia-1.
+
+Para comprobar la correcta implementación de la clase se han diseñado varios tests, destinados a comprobar si se crean correctamente estos nuevos censos, si la aplicación, como se espera, no permite la creación de censos de si o no con atributos inválidos (vacíos, demasiado gandes), o la creación de de censos sin estar logueados, sin ser administradores o repitiendo valores ya existentes; además también se comprueba que los censos de preferencia sean eliminados correctamente.
 
 Para comprobar la correcta implementación de la clase se han diseñado varios tests, destinados a comprobar si se crean correctamente estos nuevos censos, si la aplicación, como se espera, no permite la creación de censos de preferencia con atributos inválidos (vacíos, demasiado gandes), o la creación de de censos sin estar logueados, sin ser administradores o repitiendo valores ya existentes; además también se comprueba que los censos de preferencia sean eliminados correctamente.
 
@@ -137,9 +143,9 @@ Para importar a un usuario de LDAP como censo a una votación, se mandará una r
 
 ### *Para finalizar se explicará sobre los incrementos en el apartado de Mixnet:*
 
+Se ha realizado la optimización del módulo mixnet mediante paralelización de los métodos contenidos en este. Para realizar la paralelización he usado la clase Pool() de la librería multiprocessing de python. El uso es simple, usar pool.map( function, args) en la función se debe poner el código a ejecutar en paralelo, y en args un iterable con los argumentos que se deben ir pasando al código a paralelizar. En la práctica, para aplicar esto, he usado el código de los bucles for en los que se debiera hacer. Este código se pasa a un método nuevo, este recibirá el nombre del método original terminado en _worker. Y como argumentos se le pasarán los datos que use que estén inicializados fuera del bucle. Esto presenta un pequeño problema, pool.map() solo permite que se le pase un único iterable como argumento. Para solucionar esto, simplemente incluyo tuplas en caso de ser necesario. Por ejemplo, si el worker necesita una lista de strings y dos integers, los cuales son iguales en todas las ejecuciones del bucle dentro de una misma llamada, convierto esto a una lista de tuplas de (string, integer1, integer2) y las separo dentro del worker.
 
-
-
+Para comprobar esta funcionalidad, al ser una refactorización, he considerado necesario que pasara los tests existentes para este módulo, pero además, consideraba necesario comprobar las velocidades de ejecución ya que el objetivo es paralelizar. Ante esto surge un problema, con las limitaciones técnicas de las máquinas virtuales, el manejo de procesos y núcleos ralentizaba mucho la ejecución, además de no aportar tanto beneficio. Para compensar esto, he hecho un workflow que solo en los pushes a ramas relacionadas con la paralelización (es decir que sean de la épica 12) realiza todo lo necesario para al final ejecutar los tests de mixnet. Para que el resultado de los tests sean visibles, he tenido que cambiar la información de stderr que es la salida estándar del comando time a stdout.
 
 ***
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
