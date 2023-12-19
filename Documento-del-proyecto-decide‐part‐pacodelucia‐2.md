@@ -60,11 +60,48 @@ La visualización de datos a través de gráficas no solo mejora la estética de
 
 
 ***
-### Descripción del sistema (1.500 palabras aproximadamente)
+### Descripción del sistema 
 
-----
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
-----
+En este apartado, vamos a explicar el sistema desarrollado tanto desde un punto de vista funcional como arquitectónico. Se va a hacer una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Después de esto, habrá una sección que enumera explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
+
+Primero, vamos a dar una detallada descripción del sistema base sobre el que se ha estado iterando, conocido como "decide". Como hemos mencionado, se realizará una explicación desde una perspectiva funcional y arquitectónica, seguida de una descripción técnica de cada uno de sus componentes, así como la relación que estos tienen con otros subsistemas de decide.
+
+Poniendo en práctica los conceptos aprendidos en las clases teóricas y prácticas de la asignatura de EGC ("Evaluación y Gestión de la Configuración"), trabajaremos sobre esta versión educativa de la aplicación Agora, especializada en el voto electrónico. Esta aplicación es de código abierto, estando disponible en GitHub [https://github.com/wadobo/decide].
+
+Decide es una aplicación programada en Python, no obstante, mediante la interconexión entre sus diversos módulos mediante una API, podemos implementar distintas funcionalidades en distintos lenguajes de programación (Por ejemplo, podemos hacer uso de Vue, un framework de JavaScript para desarrollar el frontend de la aplicación separado del backend. Esto permite que despleguemos cada una de estas partes por separado, distribuyendo la carga entre cada una de estas. Los módulos que compone decide son:
+
+Núcleo (base): Este constituye el componente principal predeterminado dentro del framework de Django y alberga funciones compartidas por el resto de módulos.
+
+Autenticación (auth): Aquí se gestiona la autenticación de los votantes, incluyendo registro, inicio y cierre de sesión. Una de las tareas de nuestro sub-grupo fue aumentar la funcionalidad de este módulo y hacerlo funcional para el usuario.
+
+Censo (census): Contiene la lista de usuarios con votos específicos, permitiéndoles acceder y votar. Guarda una estrecha relación con el módulo de autenticación.
+
+Votación (voting): En este módulo se generan los votos. Originalmente, los votos eran de respuesta única entre varias opciones, pero en el trabajo de otros sub-grupos (en concreto, pacodelucia-1) se han incorporado dos nuevos tipos de votación: uno que permite establecer un orden de preferencia entre las opciones y otro con opciones de tipo Sí o No.
+
+Cabina de Votación (booth): Maneja la fase en la que los usuarios emiten su voto. Se requiere estar autenticado y pertenecer al censo de la votación específica de la cabina.
+
+Mixnet: Se encarga de la parte de seguridad criptográfica del sistema. Su función consiste en generar una clave compartida entre una red de computadoras de 1 a n para el cifro de votos. Este sistema garantiza el anonimato del votante al desvincular dicho votante de su voto. Los administradores no pueden modificar los datos de las votaciones sin alertar al sistema, ya que este detectaría el cambio.
+
+Postprocesado (postproc): Encargado del recuento de votos para obtener un resultado. Se aplican diversas reglas según el tipo de votación para con el objetivo de realizar un recuento preciso. Por ejemplo, en las previamente mencionadas votaciones de Sí o No de pacodelucia-1, simplemente se cuenta la frecuencia de elección de Sí y No. Sin embargo, para las votaciones por orden de preferencia, se requiere una función más compleja que asigna una puntuación según el orden de preferencia elegido por los votantes.
+
+Visualizador (Visualizer): Es un interfaz simple que muestra en una tabla los resultados, como el número de participantes o el resultado mismo de la votación. Nuestro sub-grupo se dedicó a mostrar los resultados de esta de manera más elegante, mediante la generación de gráficas, así como la muestra de información a tiempo real.
+
+Como podemos observar, el sistema está compuesto por varios módulos separados, permitiendo trabajar en distintas mejoras para las funcionalidades existentes y nuevas funcionalidades, pudiendo cada sub-grupo centrarse en distintas partes del sistema sin pisar demasiado el trabajo de los demás, reduciendo los conflictos.
+
+Ahora nos centraremos en las funcionalidades que ha añadido el equipo de trabajo a los distintos subsistemas del proyecto. Comenzando por el módulo de autenticación:
+
+Registro de usuario: El sistema base de decide permitía el registro básico de usuarios mediante una llamada POST a la API de el sistema. No obstante, no existía ninguna interfaz gráfica que permitiera este registro a el usuario promedio, ni forma de acceder a este registro sin conocer las direcciones a las que mandar estas POST requests. Nuestro grupo ha diseñado una página de registro funcional y accesible desde la página de inicio del sistema (también añadida por nuestro grupo), permitiendo a cualquier votante potencial registrarse en el sistema proporcionando un nombre de usuario, un correo electrónico (utilizado en la autenticación descrita más abajo), y una contraseña, la cual por seguridad deberá repetir. Esta página es dinámica (cambiando sus colores según el sistema del usuario esté en modo claro o modo oscuro), y está adaptada a la estética del resto de la aplicación. Una vez realizado el registro, se procederá a la autenticación por correo, descrita a continuación:
+
+
+Autenticación por correo: Como medida de seguridad y que al registrarse usuarios nos aseguraremos que el usuario tenía acceso a al correo electrónico introducido y confirmase su identidad.
+Para ello una vez realizado el registro, al usuario le es enviado un correo con un código el cual deberá introducir en el formulario al que es redirigido junto al nombre de usuario que ha registrado, en caso de que sea incorrecto el usuario no podrá iniciar sesion con ese usuario hasta que la autenticación sea realizada correctamente y este será redirigido hacia la pantalla de login para su acceso a la aplicación.
+
+Mostrar información relevante de las votaciones: Es interesante conocer datos relevantes sobre las diferentes votaciones del sistema, como pueden ser el número de votos, el porcentaje del censo que ha votado, estadísticas como la varianza, entre otras.
+Por este motivo, incluimos en el módulo Visualizer el modelo Stats, que mediante una votación dada, calcula tanto el número de votos como el porcentaje del censo, para que posteriormente sean mostrados en el frontend. Originalmente planteamos incluir más datos, como puede ser la diferencia de tiempo media entre un voto y el siguiente pero que acabaron dificultando severamente el proceso de testeo del modelo mencionado, por lo que se optó por remover esta funcionalidad extra.
+
+Mostrar información de las votaciones de todo el sistema desde la vista de un administrador: Es interesante conocer datos relevantes sobre las diferentes votaciones del sistema desde la vista de un administrador, como pueden ser el número de votaciones, el porcentaje de votaciones abiertas, porcentaje de votaciones cerradas, entre otros.
+Por este motivo, incluimos en el menú de administrador la opción de Admin Stats, que proporciona acceso a datos importantes de las votaciones del sistema en una vista general para el administrador o administradores.
+
 
 
 
