@@ -30,9 +30,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 # Resumen ejecutivo
 
-# Palabras clave:
-
-### Integración continua, sistema de votos, desarrollo, frontend, workflow, arquitectura
+## Palabras clave: Integración continua, sistema de votos, desarrollo, frontend, workflow, arquitectura
 
 El proyecto realizado por el equipo decide-part-pacodelucia-1 durante el desarrollo de la asignatura de EGC ha sido un ejercicio integral que abarcó desde la simulación del proceso de integración continua hasta la mejora sustancial del sistema Decide, un sistema de votaciones basado en el framework Django. Este informe proporciona un resumen detallado de las contribuciones y logros del equipo en este proyecto.
 
