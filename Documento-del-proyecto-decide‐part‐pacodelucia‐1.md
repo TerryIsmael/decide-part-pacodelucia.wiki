@@ -10,7 +10,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Márquez Soldán, María](https://github.com/marmarsol4) | 120 | 50 |  6238* | 20* | 6 | Frontend administrador: home, votaciones, preguntas, autoridades, censos, usuarios, datos de usuario, votos, mixnet. Integración de importación de censos y configuración inicial de frontend.
 [Morato Navarro, Juan Carlos](https://github.com/juamornav3) | 90 | 26 | 1257 | 6 | 6 | Implementación para modelo de votaciones por preferencia 
 [Morato Navarro, Olegario](https://github.com/olemornav) | 92 | 33 | 1149 | 7 | 6 | Implementación de modelo para votaciones Sí/No  
-**TOTAL** | 602  | 246| 19207 | 49 | 37 | 
+**TOTAL** | 602  | 246| 13469 | 49 | 37 | 
 
 \* Nota: Los miembros Ismael Barrera García y María Márquez Soldán han hecho commits conjuntos dada la imposibilidad de uno de los miembros de trabajar de forma correcta sobre la máquina virtual.
 
