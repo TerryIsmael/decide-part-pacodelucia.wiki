@@ -4,7 +4,7 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Alcobendas Santos, José Javier](https://github.com/JoseJavierAlcobendas) | 42:40:00 | 31 | 483  | 8 | 3 | Registro de usuarios y página de registro
+[Alcobendas Santos, José Javier](https://github.com/JoseJavierAlcobendas) | 42:40:00 | 31 | 483  | 8 | 3 | Autenticación por correo electrónico
 [Lorenzo Casas, Angel](https://github.com/anglorcas) | 32:16:42 | 13 | 268 | 6 | 6 | Estudio de datos 
 [Ruiz Aguilar, Pedro Jesús](https://github.com/PedroRuizAguilar) | 35:20:34 | 13 | 226  | 6 | 9 | Estadística de votación
 [Ruiz Jurado, Ismael](https://github.com/IsmaelRuizJurado) | 31:30:45 | 12 | 118  | 6 | 4 | Estadística de votación 
