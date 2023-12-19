@@ -9,7 +9,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Ruiz Aguilar, Pedro Jesús](https://github.com/PedroRuizAguilar) | 35:20:34 | 13 | 226  | 6 | 9 | Estadística de votación
 [Ruiz Jurado, Ismael](https://github.com/IsmaelRuizJurado) | 31:30:45 | 12 | 118  | 6 | 4 | Estadística de votación 
 [Sánchez San José, Iván](https://github.com/Yuuta094) | 33:50:02 | 22 | 304 | 6 | 6 | Pintado de gráficas
-[Sosa Corral, Alejando](https://github.com/AleSosa13) | HH | 13 | 321 | 6 | 3 | Registro de usuarios y página de registro
+[Sosa Corral, Alejando](https://github.com/AleSosa13) | 36:37:14 | 13 | 321 | 6 | 3 | Registro de usuarios y página de registro
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
