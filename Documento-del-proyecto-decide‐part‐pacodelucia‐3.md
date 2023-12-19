@@ -194,11 +194,11 @@ Ejemplo -> conf: Actualizado docker-compose.yml #1
 
 
 **Con las políticas establecidas, se procedió a la asignación de tareas del equipo decide-part-pacodelucia-3:** <br>
-Guillermo Galeano de Paz -> Paralelización de Mixnet <br>
+Guillermo Galeano de Paz -> Censo de votaciones de preferencia, paralelización de Mixnet <br>
 Lucía Pérez Romero -> Filtrado de censo, integración con decide-part-pacodelucia1 <br>
 Miguel Ángel Roldán García -> Importación de censo en LDAP, excel y exportación, despliegue con render. <br>
 Juan Romero González -> Reutilización de censo para diferentes votaciones <br>
-Álvaro Urquijo Martínez -> En un principio se iba a encargar de la reutilización de censo, una vez abandonó el proyecto esta tarea se reasignó a Juan Romero. <br>
+Álvaro Urquijo Martínez -> En un principio se iba a encargar del censo de votaciones si/no, una vez abandonó el proyecto esta tarea se reasignó a Juan Romero. <br>
 
 **Una vez establecido el reparto de tareas se redactó la estrategia a seguir para el testing:** <br>
 -Principalmente test unitarios. <br>
