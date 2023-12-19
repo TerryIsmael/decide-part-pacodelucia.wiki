@@ -9,7 +9,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Roldán García, Miguel Ángel](https://github.com/Miguel-Angel-Roldan-Garcia) | 71 | 42 | 453 ++ 101 -- | 2 | 16 | Importación/Exportación de censo. Render
 [Romero González, Juan](https://github.com/juanrg8) | 63 | 7 |  447 ++ 081 -- | 8 | 6 | Censos con preferencia y reutilización de censo 
 [Urquijo Martínez, Álvaro](https://github.com/Alvurqmar) |  |  | |  |  |  Descripción breve
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+**TOTAL** | 260,5  |  | tYY | tZZ | tII | 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
