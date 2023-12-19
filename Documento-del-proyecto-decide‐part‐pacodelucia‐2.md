@@ -10,7 +10,6 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Ruiz Jurado, Ismael](https://github.com/IsmaelRuizJurado) | 31:30:45 | 12 | 118  | 6 | 4 | Estadística de votación 
 [Sánchez San José, Iván](https://github.com/Yuuta094) | 33:50:02 | 22 | 304 | 6 | 6 | Pintado de gráficas
 [Sosa Corral, Alejando](https://github.com/AleSosa13) | HH | 13 | 321 | 6 | 3 | Registro de usuarios y página de registro
-
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
