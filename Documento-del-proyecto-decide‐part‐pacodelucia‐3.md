@@ -56,9 +56,13 @@ Una vez se implemente la funcionalidad necesaria para poder crear, actualizar y 
 
 ### *A continuación se comentará sobre el apartado de reutilización de censo para votaciones:*
 
-### *Seguidamente se expondrá en detalle los apartados relacionados con la importación y exportación :*
+### *Seguidamente se hablará de los apartados relacionados con la importación y exportación:*
 
-### *Para finalizar se explicará sobre los incrementos en el apartado de Mixnet :*
+Si se usara decide como un sistema real, donde se crean votaciones en las que van a participar potencialmente cientos de personas o más, no sería práctico tener que añadir los usuarios de uno en uno, creando un censo para cada persona. Por este motivo, hemos decidido realizar un proceso de importación y exportación de censos desde diferentes fuentes. Este sistema está centrado en Excel, pero también puede importar desde un servidor LDAP.
+
+Este proceso garantiza que pueda llegar a automatizarse la creación de censos a gran escala en un futuro o incluso la importación de datos desde otros sistemas diferentes a decide, siempre que sus usuarios puedan traducirse de alguna forma a los de decide. Además, se habilita también la opción de reutilizar completamente el censo de una votación, mediante una exportación y más tarde una importación.
+
+### *Para finalizar se explicará sobre los incrementos en el apartado de Mixnet:*
 
 
 En las secciones siguientes de este informe, se examinarán minuciosamente los distintos componentes que conforman el sistema Decide. Esto abarcará configuraciones empleadas, procedimientos de desarrollo particulares, enseñanzas adquiridas durante la ejecución del proyecto, y las deducciones resultantes. Este proyecto ha resultado ser una experiencia educativa enriquecedora que instruyó al equipo para aplicar y ampliar sus conocimientos en el ámbito del desarrollo de software, el perfeccionamiento de sistemas preexistentes y la integración continua.
@@ -88,7 +92,7 @@ Con esto cubrimos los módulos que contiene este sistema y como se puede comprob
 
 A partir de ahora, nos centraremos con más detalle en las nuevas funcionalidades añadidas por parte del equipo para este proyecto. 
 
-### *Empezando por filtrado tenemos que: *
+### *Empezando por filtrado tenemos que:*
 Se ha añadido una clase llamada UserData donde se recogen atributos como: 
 -Voter_id (id del  votante). Un tipo Positive Integer Field con el que se relacionan UserData con el usuario así como con el censo. <br>
 -Gender (género). Un tipo choiceField con las siguientes opciones: "Male" (masculino), "Female" (femenino),  "Non binary" (no binario), "No response" (No responde). <br>
@@ -106,9 +110,19 @@ Este apartado tiene dependencia con el grupo decide-part-pacodelucia-1 ya que el
 
 ### *A continuación se comentará sobre el apartado de reutilización de censo para votaciones:*
 
-### *Seguidamente se expondrá en detalle los apartados relacionados con la importación y exportación :*
+### *Seguidamente se expondrá en detalle los apartados relacionados con la importación y exportación:*
 
-### *Para finalizar se explicará sobre los incrementos en el apartado de Mixnet :*
+Para agilizar la creación de los censos, se ha creado un sistema de importación y exportación centrado en Excel. En concreto, se soportan archivos xlsx y xls en cuanto a la importación, y el archivo generado de la exportación se guardará como xlsx. 
+
+La estructura del archivo contiene 2 columnas y tantas filas como censos contenga. Las cabeceras de las columnas serían: voting_id, voter_id. Tanto importación como exportación usan esta misma estructura de la hoja de cálculo.
+
+Se podrá exportar el censo completo de la aplicación, o bien sólo el de votaciones individuales, para realizar esta distinción se añadirá la Id de la votación a exportar a la ruta de acceso.
+
+Además, se ha realizado la importación sobre un servidor LDAP. Si se proveen los datos de acceso a un servidor LDAP accesible en red, el sistema podrá listar los usuarios que existan en la estructura de directorios siguiente: ‘dc=decide,dc=org’. Hay que tener en cuenta que los usuarios deberán ser de clase ‘inetOrgPerson’ y su uid será la id del usuario correspondiente dentro de decide. El listado de usuarios contiene sólo los cn de cada usuario detectado en el servidor.
+
+Para importar a un usuario de LDAP como censo a una votación, se mandará una request con el id de la votación y el cn del usuario. Acto seguido se buscará el id del usuario y se creará un censo para esa votación. Esta operación acepta una lista de cns e importa todos ellos.
+
+### *Para finalizar se explicará sobre los incrementos en el apartado de Mixnet:*
 
 
 
@@ -157,7 +171,7 @@ Las siete reglas a usar para el mensaje de commit de git:
 ● Utiliza el modo imperativo en el título <br>
 ● Limita el cuerpo a 72 caracteres <br>
 ● Utiliza el cuerpo para explicar qué, por qué y cómo. El cuerpo es opcional. <br>
-Ejemplo -> conf : Actualizado docker-compose.yml #1
+Ejemplo -> conf: Actualizado docker-compose.yml #1
 
 
 **Con las políticas establecidas, se procedió a la asignación de tareas del equipo decide-part-pacodelucia-3:** <br>
