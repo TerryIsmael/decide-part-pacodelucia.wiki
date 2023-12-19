@@ -69,15 +69,40 @@ Se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 
 
 ***
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+### Visión global del proceso de desarrollo 
+En este apartado vamos a dar una visión general del proceso de desarrollo de el proyecto seguido y las herramientas que nuestro sub-grupo ha utilizado durante este.
 
-----
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente.
-----
+Durante el proceso hemos estado usando como guía las ideas y pautas vistas durante las lecturas y prácticas de la asignatura. A la hora de dividir el trabajo nos decidimos por módulos interconectados que permitieran la mayor interactividad entre el trabajo de cada subgrupo, aumentando el número de mejoras posibles y haciendo más importante el proceso de integración y resolución de conflictos. Una vez decididos los módulos en los que se iba a trabajar y los cambios que se iban a realizar en cada uno de estos, nos comunicamos con los otros sub-grupos para poner actividades en común y ver cómo cada una de nuestras actividades dependían de las actividades de los demás, ya que una importante parte de la asignatura es el entender y practicar la integración Continua. De estas reuniones se sacaron conclusiones y se realizaron ajustes para determinar las tareas finales que se acabarían implementando. Así fue como decidimos implementar un registro de usuarios, la autenticación por correo, las gráficas de las votaciones y la información relevante de las mismas, ya que estos módulos estaban muy relacionados con lo de los demás grupos y la hora de realizar la integración se iban a generar dependencias y conflictos a resolver.
+
+Para estas comunicaciones principalmente utilizamos un servidor de Discord del grupo, donde se establecen fechas para reuniones (tanto en el propio servidor como presenciales) en las que discutimos estos temas y tras las cuales se generaban actas (las cuales se pueden encontrar en el diario de equipo). En este servidor es donde también se pueden encontrar plantillas para los mensajes de los commits, estructura de las issues y nombramiento de ramas. Estas plantillas fueron más tarde añadidas al repositorio del grupo.
+
+En un principio todo este se iba a realizar con Django tanto la parte de backend como la de frontend, sin embargo debido a la decisión del grupo de implementar la interfaz de usuario con Vue.js, nos cambió todos los planes ya que esto suponía una serie de cambios en la configuración del proyecto, el despliegue del frontend y el backend por separado y el tiempo de adaptación a la nueva tecnología.
+
+ Con las tareas a realizar claras faltaba informar al resto de equipos y consensuar aspectos como la gestión de código, incidencias y política de commits. Se ofrecieron varias alternativas a la hora de establecer una política de ramas las cuales fueron sometidas a votación entre todos los grupos y finalmente se decidió usar la política establecida en el diario de equipo, la cual consiste en utilizar una estrategia similar a GitFlow.
+
+Para realizar los test para las diferentes implementaciones se optó por una estrategia de errores conocidos y cobertura CRUD, creando así los diferentes tests unitarios y de vista que se han implementado en el proyecto. Además se realizaron pruebas de sistemas para las  información relevante de las votaciones,además de pruebas de carga en las estadísticas de las votaciones y varias pruebas de interfaz tanto del registro como de las gráficas sin embargo estas al desplegar la aplicación no se pudieron subir.
+
+Ya hemos visto todo lo relacionado con la gestión del repositorio y qué componentes fueron los candidatos a desarrollar, falta ver qué proceso de cambio ha seguido el equipo. Para explicar dicho proceso tendremos en cuenta un hipotético caso de petición de cambio ficticio. Los pasos que se deberían realizar para procesar dicha petición es el siguiente:
+
+* Aprobación de la solicitud: Lo primero que se debe hacer es recibir una solicitud de cambio la cual será estudiada minuciosamente para comprobar el posible impacto que pueda implicar en la aplicación de manera que se pueda decidir sobre si aprobarla o rechazarla si procede. El equipo tiene mucho cuidado viendo los motivos por los que se solicita el cambio para ver si realmente es necesario para continuar con el desarrollo para evitar retrasos por cambios continuos. En caso de finalmente ser aprobada se pasa a la siguiente fase.
+
+* Creación de una issue: Se creará una issue asociada al cambio solicitado y si procede a la épica con la que presente relación. En caso de pertenecer a una épica la rama que se cree para integrar el cambio vendrá de la rama épica correspondiente. Sólo entonces el desarrollador asignado podrá comenzar a incorporar el cambio.
+
+* Aceptación del cambio: Una vez desarrollado pasará una serie de test asociados al cambio realizado para asegurarnos de que la funcionalidad trabaja como se esperaba y se creará una pull request para integrar el cambio en la rama épica. En caso de que la pull request pase el análisis de codacy y no se detecten problemas por parte del revisor, la rama del cambio será mergeada a la rama épica para posteriormente integrarse en develop una vez finalizada la épica a la que pertenece.
+
+* Cierre de épica: cuando la épica se completa se procede a solicitar una pull request para integrar la funcionalidad en la rama develop. Dicha pull request debe ser aprobada por Codacy y por un miembro del equipo, una vez cumpla dichos requisitos se procede a aceptar la pull request permitiendo la integración de esta funcionalidad en develop, donde se activará el workflow para comprobar que los elementos incluidos no rompen la funcionalidad anterior y se puede crear la build.
+
+* Release: cuando hay suficiente funcionalidad en develop se genera una release y se mergea la rama develop a main finalizando con el proceso de cambio en el entorno de producción.
+
+En el siguiente apartado se ofrece un ejemplo de cambio hipotético para poder ver más en detalle todo el proceso descrito anteriormente.
+
+
+
+
 
 
 ***
-### Entorno de desarrollo (800 palabras aproximadamente)
+### Entorno de desarrollo 
 
 En este apartado, se detallará la información relativa al contexto empleado por el equipo decide-part-pacodelucia-2 para realizar ajustes en el sistema Decide, junto con los pasos fundamentales para la instalación del sistema en la máquina local.
 
