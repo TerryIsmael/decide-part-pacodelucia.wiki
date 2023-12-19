@@ -46,7 +46,7 @@ Adicionalmente, el proyecto permitió al equipo adquirir un conocimiento profund
 
 En los siguientes apartados de este documento, se explorarán en detalle los diferentes elementos que componen el sistema Decide, incluyendo configuraciones utilizadas, procesos de desarrollo específicos, lecciones aprendidas durante el proyecto, y conclusiones extraídas. Este proyecto ha sido una experiencia educativa enriquecedora que ha permitido al equipo aplicar y ampliar sus conocimientos en el desarrollo de software, integración continua y mejora de sistemas existentes.
 
-### Descripción del sistema (1.500 palabras aproximadamente)
+### Descripción del sistema
 
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
