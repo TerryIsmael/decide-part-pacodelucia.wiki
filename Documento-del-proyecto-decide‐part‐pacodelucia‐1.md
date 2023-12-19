@@ -5,11 +5,11 @@
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Arriaza Arriaza, Daniel](https://github.com/darkgigi) | 80 | 28 | 1373 | 8 | 6 | Home de usuario. Frontend administrador: login, tokens
-[Barrera García, Ismael](https://github.com/TerryIsmael) | 120 | 44 | YY | ZZ | II | Frontend administrador: home, votaciones, preguntas, autoridades, censos, usuarios, datos de usuario, votos, mixnet. Integración de importación de censos y configuración inicial de frontend.
+[Barrera García, Ismael](https://github.com/TerryIsmael) | 120 | 44 |  6743* | 20* | 6 | Frontend administrador: home, votaciones, preguntas, autoridades, censos, usuarios, datos de usuario, votos, mixnet. Integración de importación de censos y configuración inicial de frontend.
 [González Castillero, Rafael](https://github.com/rafgoncas1) | 120 | 65 | 2947 | 8 | 7 | Login, Home, 404, Navbar, Proceso votación y encriptado, custom_runner.py, Workflow, Docker 
-[Márquez Soldán, María](https://github.com/marmarsol4) | 120 | 50 | YY | ZZ | II | Frontend administrador: home, votaciones, preguntas, autoridades, censos, usuarios, datos de usuario, votos, mixnet. Integración de importación de censos y configuración inicial de frontend.
-[Morato Navarro, Juan Carlos](https://github.com/juamornav3) | 90 | 26 | 1257 | 06 | 06 | Implementación para modelo de votaciones por preferencia 
-[Morato Navarro, Olegario](https://github.com/olemornav) | 92 | 33 | 1149 | 07 | 06 | Implementación de modelo para votaciones Sí/No  
+[Márquez Soldán, María](https://github.com/marmarsol4) | 120 | 50 |  6238* | 20* | 6 | Frontend administrador: home, votaciones, preguntas, autoridades, censos, usuarios, datos de usuario, votos, mixnet. Integración de importación de censos y configuración inicial de frontend.
+[Morato Navarro, Juan Carlos](https://github.com/juamornav3) | 90 | 26 | 1257 | 6 | 6 | Implementación para modelo de votaciones por preferencia 
+[Morato Navarro, Olegario](https://github.com/olemornav) | 92 | 33 | 1149 | 7 | 6 | Implementación de modelo para votaciones Sí/No  
 **TOTAL** | 602  | 246| tYY | tZZ | tII | 
 
 \* Nota: Los miembros Ismael Barrera García y María Márquez Soldán han hecho commits conjuntos dada la imposibilidad de uno de los miembros de trabajar de forma correcta sobre la máquina virtual.
