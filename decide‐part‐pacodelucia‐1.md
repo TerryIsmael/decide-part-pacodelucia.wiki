@@ -16,5 +16,6 @@
 
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/TerryIsmael/decide-part-pacodelucia) 
-* [Sistema desplegado](https://loquesea.com.es) 
+* [Sistema desplegado (Backend)](https://decideback.onrender.com/) 
+* [Sistema desplegado (Frontend)](https://decidefront.onrender.com/) 
 
