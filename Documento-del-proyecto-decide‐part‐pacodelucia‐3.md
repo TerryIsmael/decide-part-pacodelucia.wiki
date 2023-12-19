@@ -7,7 +7,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Galeano de Paz, Guillermo](https://github.com/guigalde) | HH | XX | YY | ZZ | II | Descripción breve 
 [Pérez Romero, Lucía](https://github.com/Lucperrom) | 64 | 10 |  1,228 ++    751 -- | 11 | 3 | Filtrado de censo, integración con decide-part-pacodelucia1
 [Roldán García, Miguel Ángel](https://github.com/Miguel-Angel-Roldan-Garcia) | HH | XX | YY | ZZ | II | Importación/Exportación de censo. Render
-[Romero González, Juan](https://github.com/juanrg8) | HH | XX |  447++             81-- | ZZ | II | Censos con preferencia y reutilización de censo 
+[Romero González, Juan](https://github.com/juanrg8) | HH | XX |  447 ++          81 -- | ZZ | II | Censos con preferencia y reutilización de censo 
 [Urquijo Martínez, Álvaro](https://github.com/Alvurqmar) |  |  | |  |  |  Descripción breve
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
@@ -54,7 +54,11 @@ Así mismo da la opción de hacer un estudio donde se puedan sacar conclusiones 
 
 Una vez se implemente la funcionalidad necesaria para poder crear, actualizar y filtrar por las características, todas ellas se testean antes de subirlo a la épica correspondiente, para asegurarse de que todo lo que se sube a dicha rama funciona correctamente. 
 
-### *A continuación se comentará sobre el apartado de reutilización de censo para votaciones:*
+### *A continuación se comentará sobre el apartado de reutilización de censo para votaciones y censos de preferencia:*
+
+Debido al nuevo tipo de votación, las votaciones de preferencia, se ha propuesto la creación de un nuevo tipo de censo, los censos de preferencia. Al ser un tipo nuevo de votación, es necesario diferenciar los censos para distintos tipos de votaciones, por lo que la creación y uso de estos nuevos censos es necesaria para el uso de estas nuevas votaciones.
+
+Además, con el objetivo de acelerar el proceso de creación de censos, se ha decidido implementar la función de poder reutilizar censos creados para otras votaciones. Gracias a esta funcionalidad, al crear una nueva votación el tiempo empleado en la creación de nuevos censos ha sido reducido considerablemente, y los pasos para esto se simplifican al ser simplemente seleccionar una votación existente y una votación objetivo.
 
 ### *Seguidamente se hablará de los apartados relacionados con la importación y exportación:*
 
@@ -108,7 +112,16 @@ Para finalizar se han hecho tests que prueban al 100% todo el código añadido t
 
 Este apartado tiene dependencia con el grupo decide-part-pacodelucia-1 ya que ellos se encargan de programar el frontend necesario para poder utilizar el filtrado añadido. 
 
-### *A continuación se comentará sobre el apartado de reutilización de censo para votaciones:*
+### *A continuación se comentará sobre el apartado de reutilización de censo para votaciones y censos de preferencia:*
+
+Al existir un nuevo tipo de votación, ha sido necesario crear un nuevo tipo de censo, los censos de preferencia. Para la creación de los mismos, se ha creado un modelo en el models.py de la aplicación census, mediante una clase llamada CensusPreference, la cual contiene dos atributos, voting_preference_id que hace referencia a la id de la votación de preferencia, y voter_id, que se refiere a la id del votante perteneciente a esa votación. 
+
+Para comprobar la correcta implementación de la clase se han diseñado varios tests, destinados a comprobar si se crean correctamente estos nuevos censos, si la aplicación, como se espera, no permite la creación de censos de preferencia con atributos inválidos (vacíos, demasiado gandes), o la creación de de censos sin estar logueados, sin ser administradores o repitiendo valores ya existentes; además también se comprueba que los censos de preferencia sean eliminados correctamente.
+
+Además de la creación de censos de preferencia, se ha implementado en la aplicación la funcionalidad que permite la reutilización de censos para que, a la hora de crear nuevas votaciones, no sea necesario crear los censos de uno en uno, sino reutilizar los censos existentes de otras votaciones y agilizar el proceso enormemente. 
+
+Para ello, se ha implementado en el archivo admin.py de la aplicación census, la función reuse_census, dentro de la clase CensusAdmin. Esta función se encarga de, a partir de una selección de censos, y una id de votación, crear nuevos censos para la votación con la id seleccionada. Además, se ha creado en el archivo views.py, una función que permite que, accediendo al enlace ‘census/census-reuse/’ se pueda realizar esto de forma más cómoda, seleccionando una id de votación de la cual se quieren reusar los censos, y una id de votación para la cual quieren crearse estos censos, de forma que se recorren todos los censos de la votación origen y por cada uno se crea uno nuevo para la votación destino.
+
 
 ### *Seguidamente se expondrá en detalle los apartados relacionados con la importación y exportación:*
 
