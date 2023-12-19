@@ -4,7 +4,7 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Galeano de Paz, Guillermo](https://github.com/guigalde) | HH | XX | YY | ZZ | II | Descripción breve 
+[Galeano de Paz, Guillermo](https://github.com/guigalde) | 62.5 | 16 | 393 ++    122 -- | 3 | 2| Censos de si o no y paralelización mixnet 
 [Pérez Romero, Lucía](https://github.com/Lucperrom) | 64 | 10 |  1,228 ++    751 -- | 11 | 3 | Filtrado de censo, integración con decide-part-pacodelucia1
 [Roldán García, Miguel Ángel](https://github.com/Miguel-Angel-Roldan-Garcia) | HH | XX | YY | ZZ | II | Importación/Exportación de censo. Render
 [Romero González, Juan](https://github.com/juanrg8) | 63 | 7 |  447 ++          81 -- | ZZ | II | Censos con preferencia y reutilización de censo 
