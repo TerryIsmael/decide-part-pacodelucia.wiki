@@ -5,7 +5,7 @@
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Arriaza Arriaza, Daniel](https://github.com/darkgigi) | 80 | 28 | 1373 | 8 | 6 | Home de usuario. Frontend administrador: login, tokens
-[Barrera García, Ismael](https://github.com/TerryIsmael) | 120 | 44 |  6743* | 20* | 6 | Frontend administrador: home, votaciones, preguntas, autoridades, censos, usuarios, datos de usuario, votos, mixnet. Integración de importación de censos y configuración inicial de frontend.
+[Barrera García, Ismael](https://github.com/TerryIsmael) | 120 | 45 |  6743* | 20* | 6 | Frontend administrador: home, votaciones, preguntas, autoridades, censos, usuarios, datos de usuario, votos, mixnet. Integración de importación de censos y configuración inicial de frontend.
 [González Castillero, Rafael](https://github.com/rafgoncas1) | 120 | 65 | 2947 | 8 | 7 | Login, Home, 404, Navbar, Proceso votación y encriptado, custom_runner.py, Workflow, Docker 
 [Márquez Soldán, María](https://github.com/marmarsol4) | 120 | 51 |  6238* | 20* | 6 | Frontend administrador: home, votaciones, preguntas, autoridades, censos, usuarios, datos de usuario, votos, mixnet. Integración de importación de censos y configuración inicial de frontend.
 [Morato Navarro, Juan Carlos](https://github.com/juamornav3) | 90 | 26 | 1416 | 6 | 6 | Implementación para modelo de votaciones por preferencia 
