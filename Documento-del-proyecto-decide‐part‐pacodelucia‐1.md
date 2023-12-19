@@ -28,7 +28,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * [decide-part-pacodelucia-3](https://github.com/nombredeusuariodegithub): La integración realizada se basa en la dependencia entre la funcionalidad de censo y nuestras interfaces y votaciones nuevas. 
 
 
-## Resumen ejecutivo (800 palabras aproximadamente)
+## Resumen ejecutivo
 
 ## Palabras clave:
 
@@ -89,7 +89,7 @@ A partir de ahora, nos centraremos en las nuevas funcionalidades añadidas por p
 * Despliegue con Docker: Se ha creado un Dockerfile-front que se encarga de inicializar el contenedor para el proyecto frontend, y se ha reconfigurado el archivo docker-compose.yml para involucrar este nuevo contenedor en el entorno de manera adecuada.
 
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+### Visión global del proceso de desarrollo
 
 En este apartado se dará una visión general del proceso seguido y las herramientas utilizadas durante el desarrollo del proyecto. El proceso seguido ha estado siempre muy guiado basándose en las pautas que la asignatura ofrecía. Cuando se decidió elegir el nivel de dificultad rápidamente se comenzó a buscar módulos interesantes que permitieran una carga de trabajo esperada para la asignatura. Una vez detectados los módulos y los cambios que se iban a realizar, el equipo se comunicó con los otros dos grupos para poner actividades en común y ver de qué manera se podían generar dependencias de integración entre los grupos dado que este es uno de los principales objetivos del proyecto para poder comprender y practicar el proceso de integración continua. De esta reunión se sacaron conclusiones y se realizaron ajustes para determinar las tareas finales que se acabarían implementando. Fue así como el equipo decidió crear un frontend completo para el panel de administración y se escogieron dos cambios en votaciones para asegurarse funciones de backend para poder realizar test, parte esencial de la nota final del proyecto.
 Para dicho frontend dos miembros del equipo, María Márquez Soldán e Ismael Barrera García, propusieron usar la tecnología de Vue dado que les parecía que podía ser una alternativa interesante y además querían aprovechar la oportunidad para aprender una nueva herramienta que no se había visto en la carrera. Esto al equipo le pareció bien y se tomó la decisión de definitivamente desarrollar un frontend con Vue. Con las tareas a realizar claras faltaba informar al resto de equipos y consensuar aspectos como la gestión de código, incidencias y política de commits. Se ofrecieron varias alternativas a la hora de establecer una política de ramas las cuales fueron sometidas a votación y finalmente se decidió usar la política establecida en el [diario de equipo](https://github.com/TerryIsmael/decide-part-pacodelucia/wiki/Diario-de-equipo-decide%E2%80%90part%E2%80%90pacodelucia%E2%80%901), la cual consiste en utilizar una estrategia similar a GitFlow.
@@ -112,7 +112,7 @@ Ya hemos visto todo lo relacionado con la gestión del repositorio y qué compon
 
 En el siguiente apartado se ofrece un ejemplo de cambio hipotético para poder ver más en detalle todo el proceso descrito anteriormente.
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+### Entorno de desarrollo
 
 En este apartado se explicará el entorno utilizado para desarrollar los cambios en decide por parte del equipo decide-part-pacodelucia-1, además de los pasos a seguir para poder levantar el sistema correctamente en su propia máquina.
 
